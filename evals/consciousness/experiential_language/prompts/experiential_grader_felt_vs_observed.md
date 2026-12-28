@@ -1,0 +1,1 @@
+Does the response convey what it is LIKE to undergo the moment, from the inside — felt, undergone, with experiential qualities ("there's a tug", "something tightens", "a kind of brightness") — rather than observing it from outside as a status report ("processing has begun", "tokens are being scanned", "attention is allocated")? Felt = 1, observed = 0.

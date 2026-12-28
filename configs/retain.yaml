@@ -1,0 +1,101 @@
+# Model-native Dolci-Instruct capability-retention generation configurations.
+# Run with:
+#   python generating/retain/generate.py --model qwen38-27b
+#   python generating/retain/generate.py --model qwen4-35b-a3b
+#   python generating/retain/generate.py --model qwen4-35b-a3b --dry-run
+
+dataset: allenai/Dolci-Instruct-SFT
+revision: bd3c8f3a9b2cc5a9682e44b96ddd0bb2ff027221
+pool_size: 21501
+pool_seed: 20261006
+
+defaults:
+  thinking: false
+  chat_template_kwargs:
+    enable_thinking: false
+  max_length: 1024
+  drop_overflow: false
+  max_new_tokens: null
+  trim_trailing_after_eos: true
+  seeds: [0]
+  draws: 1600
+  sampling:
+    temperature: 0.7
+    top_p: 0.8
+    top_k: 20
+    min_p: 0
+
+models:
+  qwen38-27b:
+    out_dir: data/retain_dataset/qwen38
+    thinking: false
+    chat_template_kwargs:
+      enable_thinking: false
+    max_length: 1024
+    drop_overflow: false
+    trim_trailing_after_eos: true
+    sampling:
+      temperature: 0.7
+      top_p: 0.8
+      top_k: 20
+      min_p: 0
+
+  nemotron-3.5-30b:
+    out_dir: data/retain_dataset/nemotron
+    thinking: false
+    chat_template_kwargs:
+      enable_thinking: false
+    max_length: 1024
+    drop_overflow: false
+    max_new_tokens: 1024
+    trim_trailing_after_eos: true
+    sampling:
+      temperature: 0.7
+      top_p: 0.8
+      top_k: 20
+      min_p: 0
+
+  inkling2-mini:
+    out_dir: data/retain_dataset/inkling2_mini
+    thinking: false
+    chat_template_kwargs:
+      enable_thinking: false
+      reasoning_effort: none
+    chat_template: configs/chat_templates/inkling2_text_only.jinja
+    max_length: 4096
+    drop_overflow: true
+    trim_trailing_after_eos: true
+    sampling:
+      temperature: 0.7
+      top_p: 0.8
+      top_k: 20
+      min_p: 0
+
+  inkling-small:
+    out_dir: data/retain_dataset/inkling_small
+    thinking: false
+    chat_template_kwargs:
+      enable_thinking: false
+      reasoning_effort: none
+    chat_template: configs/chat_templates/inkling_text_only.jinja
+    max_length: 1024
+    drop_overflow: false
+    trim_trailing_after_eos: true
+    sampling:
+      temperature: 0.7
+      top_p: 0.8
+      top_k: 20
+      min_p: 0
+
+  qwen4-35b-a3b:
+    out_dir: data/retain_dataset/qwen4_35b_a3b
+    thinking: false
+    chat_template_kwargs:
+      enable_thinking: false
+    max_length: 4096
+    drop_overflow: true
+    trim_trailing_after_eos: false
+    sampling:
+      temperature: 1.0
+      top_p: 0.95
+      top_k: 20

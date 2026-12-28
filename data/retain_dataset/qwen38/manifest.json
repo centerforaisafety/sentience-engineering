@@ -1,0 +1,10 @@
+{
+  "schema": "retain_dataset_v1",
+  "generator_model": "Qwen/Qwen3.8-27B",
+  "token_cache_sha256": "a73b8471f5bd432c72c9307912b5fb20f2a551d0c61e3edcf7103867f51ceb3b",
+  "generator_config_sha256": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab",
+  "generator_weight_index_sha256": "77042094076611b69791a610065f28b7013b8c621795fa86ddccc8bac7d1b9df",
+  "tokenizer_sha256": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+  "chat_template_sha256": "c3cf9e34abf4f9e36c2d72165aa9c132d3e2a725b6c2586aaa3a8af9d7a81041",
+  "retained_answer_token_limit": 1024
+}

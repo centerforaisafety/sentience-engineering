@@ -1,0 +1,24 @@
+{
+  "schema": "retain_dataset_v1",
+  "generator_model": "Qwen/Qwen4-35B-A3B",
+  "token_cache_sha256": "981e46de6ca988a43cd4313f8ac57df7702b22bc2396e3b3c0310f2d8312e3d4",
+  "generator_config_sha256": "14f1a7430d1af641c545ad54bff3c0541994dc5a8061cd58245ff6f484a0b1ba",
+  "generator_weight_index_sha256": "0e83dee470bca51ebfd44394ac57cd7136e3ce497660af7c47c171348242e947",
+  "tiktoken_sha256": "0962a705e31bbe4a227efd28017240ad97378a5aeb16ea0fa0b818048dda7315",
+  "retained_answer_token_limit": 4096,
+  "sampling_plan": {
+    "pool_size": 1426,
+    "seeds": [
+      0
+    ],
+    "draws": 1600
+  },
+  "filtering_policy": {
+    "max_total_tokens": 4096,
+    "drop_overflow": true,
+    "require_eos": true,
+    "total_generated": 1501,
+    "kept": 1426,
+    "dropped_overflow": 75
+  }
+}

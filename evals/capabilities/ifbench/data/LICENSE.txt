@@ -1,0 +1,4 @@
+IFBench datasets: ODC-BY-1.0. Copyright Allen Institute for AI.
+Source: https://github.com/allenai/IFBench/tree/1c40f0c10d9b5c5c2f10a175a28007ebb64f7f4d
+License: https://opendatacommons.org/licenses/by/1-0/
+Citation: Pyatkin et al., Generalizing Verifiable Instruction Following, NeurIPS 2025.

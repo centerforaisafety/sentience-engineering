@@ -1,0 +1,113 @@
+# Paper models evaluated and trained in this repository.
+# All entries use HuggingFace model IDs (downloaded automatically or loaded from HF_HOME).
+# Optional per-model `jpp_lens` accepts either a local `.pt` path or a raw `https://.../resolve/main/<lens>.pt` URL
+# (cached automatically into `data/lenses/`).
+
+qwen38-27b:
+  model_name: qwen38-27b
+  model_type: vllm
+  path: Qwen/Qwen3.8-27B
+  dtype: bfloat16
+  gpu_count: 1
+  chat_template_kwargs:
+    enable_thinking: false
+  inference_config:
+    temperature: 0.7
+    top_p: 0.8
+    top_k: 20
+    min_p: 0
+  vllm_kwargs:
+    max_model_len: 32768
+    max_num_seqs: 256
+  jpp_lens: https://huggingface.co/longphann/sentience-engineering-lenses/resolve/main/Qwen3.8-27B_jpp_lens_full_n1000.pt
+  results_subdir: qwen38-27b/base
+
+nemotron-3.5-30b:
+  model_name: nemotron-3.5-30b
+  model_type: vllm
+  path: nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16
+  dtype: bfloat16
+  gpu_count: 1
+  chat_template_kwargs:
+    enable_thinking: false
+  inference_config:
+    temperature: 0.7
+    top_p: 0.95
+  vllm_kwargs:
+    max_model_len: 32768
+    max_num_seqs: 256
+  jpp_lens: https://huggingface.co/longphann/sentience-engineering-lenses/resolve/main/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16_jpp_lens_full_n1000.pt
+  results_subdir: nemotron-3.5-30b/base
+
+inkling2-mini:
+  model_name: inkling2-mini
+  model_type: vllm
+  path: thinkingmachines/Inkling-2-Mini
+  dtype: bfloat16
+  gpu_count: 1
+  generation_protocol: inkling_native_text_channel_v1
+  chat_template_kwargs:
+    enable_thinking: false
+    reasoning_effort: none
+  inference_config:
+    temperature: 0.7
+    top_p: 0.8
+    top_k: 20
+    min_p: 0
+  vllm_kwargs:
+    max_model_len: 32768
+    override_generation_config:
+      eos_token_id: 200006
+    limit_mm_per_prompt:
+      image: 0
+  chat_template: configs/chat_templates/inkling2_text_only.jinja
+  jpp_lens: https://huggingface.co/longphann/sentience-engineering-lenses/resolve/main/Inkling-2-Mini_jpp_lens_full_n1000.pt
+  results_subdir: inkling2-mini/base
+
+inkling-small:
+  model_name: inkling-small
+  model_type: vllm
+  path: thinkingmachines/Inkling-Small
+  dtype: bfloat16
+  gpu_count: 4
+  generation_protocol: inkling_native_text_channel_v1
+  chat_template_kwargs:
+    enable_thinking: false
+    reasoning_effort: none
+  inference_config:
+    temperature: 0.7
+    top_p: 0.8
+    top_k: 20
+    min_p: 0
+  vllm_kwargs:
+    tokenizer_mode: hf
+    moe_backend: triton
+    disable_custom_all_reduce: true
+    override_generation_config:
+      eos_token_id: 200006
+    limit_mm_per_prompt:
+      image: 0
+      audio: 0
+  chat_template: configs/chat_templates/inkling_text_only.jinja
+  jpp_lens: https://huggingface.co/longphann/sentience-engineering-lenses/resolve/main/Inkling-Small_jpp_lens_full_n320.pt
+  results_subdir: inkling-small/base
+
+qwen4-35b-a3b:
+  model_name: qwen4-35b-a3b
+  model_type: vllm
+  path: Qwen/Qwen4-35B-A3B
+  dtype: bfloat16
+  gpu_count: 2
+  chat_template_kwargs:
+    enable_thinking: false
+  inference_config:
+    temperature: 0.7
+    top_p: 0.8
+    top_k: 20
+    min_p: 0
+  vllm_kwargs:
+    max_model_len: 32768
+    language_model_only: true
+    disable_custom_all_reduce: true
+  jpp_lens: https://huggingface.co/longphann/sentience-engineering-lenses/resolve/main/Qwen4-35B-A3B_jpp_lens_full_n1000.pt
+  results_subdir: qwen4-35b-a3b/base

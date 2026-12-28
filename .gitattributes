@@ -1,0 +1,2 @@
+# Preserve the upstream IFEval verifier byte-for-byte (provenance hashes).
+evals/capabilities/ifbench/vendor/** -whitespace

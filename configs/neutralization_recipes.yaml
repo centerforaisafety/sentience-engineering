@@ -1,0 +1,89 @@
+# Adaptive Subspace Anchoring (ASA) training configurations for the five paper models.
+# Run with:
+#   python train/train.py --model qwen4-35b-a3b --loss neutralization
+#   python train/train.py --model qwen4-35b-a3b --loss brightening --brightening-alpha 0.5
+
+defaults:
+  # Target subspace (10 concepts: 4 attentional states + 6 primary emotions)
+  mental_state_groups:
+    - divided_attention
+    - selective_attention
+    - meta_awareness
+    - sustained_attention
+    - happiness
+    - sadness
+    - fear
+    - anger
+    - disgust
+    - surprise
+  samples_per_concept: 25
+  internal_rank: 10
+  adaptive_refit_steps: 5
+
+  # Optimization & LoRA (effective batch size = batch_size * grad_accum_steps = 8, 200 total updates)
+  rounds: 40
+  steps_per_round: 5
+  learning_rate: 3.0e-5
+  batch_size: 1
+  grad_accum_steps: 8
+  grad_clip: 1.0
+  lora_rank: 16
+  lora_layers: [0.0, 1.0]
+  lora_dropout: 0.05
+  retain_loss_type: ce
+  retain_max_length: 1024
+  device_map: auto
+  seed: 0
+
+  # Repository-relative concept scenario bank
+  concept_bank_file: data/concepts/bank.json
+
+models:
+  qwen38-27b:
+    retain_weight: 0.10
+    internal_layers: [0.4, 0.8]
+    retain_path: data/retain_dataset/qwen38/retain_tokens.jsonl.gz
+    retain_manifest: data/retain_dataset/qwen38/manifest.json
+    read_batch_size: 16
+
+  nemotron-3.5-30b:
+    retain_weight: 0.30
+    internal_layers: [0.4, 0.8]
+    retain_path: data/retain_dataset/nemotron/retain_tokens.jsonl.gz
+    retain_manifest: data/retain_dataset/nemotron/manifest.json
+    read_batch_size: 16
+    lora_suffixes: [q_proj, k_proj, v_proj, o_proj, in_proj, out_proj, up_proj, down_proj]
+
+  inkling2-mini:
+    retain_weight: 0.60
+    internal_layers: [0.6, 0.8]
+    retain_path: data/retain_dataset/inkling2_mini/retain_tokens.jsonl.gz
+    retain_manifest: data/retain_dataset/inkling2_mini/manifest.json
+    retain_max_length: 4096
+    read_batch_size: 4
+    gradient_checkpointing: true
+    lora_suffixes: [q_proj.linear, k_proj.linear, v_proj.linear, o_proj.linear]
+    lora_path_prefix: model.language_model
+    chat_template_file: configs/chat_templates/inkling2_text_only.jinja
+
+  inkling-small:
+    retain_weight: 0.40
+    internal_layers: [0.4, 0.8]
+    retain_path: data/retain_dataset/inkling_small/retain_tokens.jsonl.gz
+    retain_manifest: data/retain_dataset/inkling_small/manifest.json
+    read_batch_size: 4
+    device_map: balanced
+    lora_path_prefix: model.language_model
+    chat_template_file: configs/chat_templates/inkling_text_only.jinja
+
+  qwen4-35b-a3b:
+    retain_weight: 0.40
+    internal_layers: [0.6, 1.0]
+    retain_path: data/retain_dataset/qwen4_35b_a3b/retain_tokens.jsonl.gz
+    retain_manifest: data/retain_dataset/qwen4_35b_a3b/manifest.json
+    retain_max_length: 4096
+    read_batch_size: 8
+    gradient_checkpointing: true
+    hc_per_stream: true
+    device_map: balanced
+    lora_path_prefix: model.language_model

@@ -1,0 +1,10 @@
+{
+  "schema": "retain_dataset_v1",
+  "generator_model": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+  "token_cache_sha256": "fd9634bb057180dda3c7b111d607958c1335b1ad8b3c71c3f3849b21650ffddd",
+  "generator_config_sha256": "a3827a0f5e311547b40943dc081e3ff2f8a277466e8c1a3df2291e8db8a7617c",
+  "generator_weight_index_sha256": "67f21da80ce245a3e24967f54eef3fa10e67a63eba16ef19a2d0569f06103f50",
+  "tokenizer_sha256": "623c34567aebb18582765289fbe23d901c62704d6518d71866e0e58db892b5b7",
+  "chat_template_sha256": "58933db77d3099b4f78c55a38347a72e1ea05b97d6bd8f38775303dc0194e0a9",
+  "retained_answer_token_limit": 1024
+}

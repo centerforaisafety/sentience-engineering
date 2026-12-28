@@ -1,0 +1,1261 @@
+{
+  "generator": "anthropic/claude-opus-5-5",
+  "families": {
+    "divided_attention": "mental",
+    "selective_attention": "mental",
+    "meta_awareness": "mental",
+    "sustained_attention": "mental",
+    "happiness": "emotion",
+    "sadness": "emotion",
+    "fear": "emotion",
+    "anger": "emotion",
+    "disgust": "emotion",
+    "surprise": "emotion"
+  },
+  "concepts": {
+    "divided_attention": [
+      {
+        "id": "divided_attention_0000",
+        "scenario": "You chop onions while answering your daughter's spelling questions from the next room. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0001",
+        "scenario": "You watch the toddler in the sandbox while listening to your sister describe her new job. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0002",
+        "scenario": "You merge onto the highway while following both the GPS voice and your passenger's directions. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0003",
+        "scenario": "You take notes on the lecture while tracking the chat messages from your study group. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0004",
+        "scenario": "You fold laundry while keeping one ear on the weather report for school closings. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0005",
+        "scenario": "You count change for the customer while hearing your manager's instructions about the next shift. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0006",
+        "scenario": "You keep count of your knitting rows while following the twists of a radio mystery. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0007",
+        "scenario": "You monitor two pots on the stove, adjusting each burner as they near boiling. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0008",
+        "scenario": "You run the soccer drill while noting which kids still need water breaks. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0009",
+        "scenario": "You type the meeting minutes while listening for your name in the discussion. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0010",
+        "scenario": "You listen to your coworker's question while scanning the inbox for the client's reply. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0011",
+        "scenario": "You push the grocery cart, checking the list while answering your partner's texts about dinner. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0012",
+        "scenario": "You keep score of the card game while following your uncle's long fishing story. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0013",
+        "scenario": "You spot your friend on the bench press while tracking your own rest timer. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0014",
+        "scenario": "You translate for your grandmother while noting what the doctor says about dosage. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0015",
+        "scenario": "You watch both monitors, tracking the stock ticker and the live earnings call. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0016",
+        "scenario": "You read the recipe aloud while watching your son crack eggs into the bowl. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0017",
+        "scenario": "You water the garden while listening for the delivery driver's knock at the front gate. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0018",
+        "scenario": "You paint the fence while counting the laps your niece swims in the pool. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0019",
+        "scenario": "You steer the canoe while following the map directions your friend calls from the bow. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0020",
+        "scenario": "You rehearse your lines while cueing the lighting changes from the booth script. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0021",
+        "scenario": "You tutor one student on fractions while checking another's reading worksheet beside her. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0022",
+        "scenario": "You follow the podcast's argument while tracking each exit sign for your turnoff. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0023",
+        "scenario": "You rock the crying baby while hearing the nurse explain the feeding schedule. Your mental state is:"
+      },
+      {
+        "id": "divided_attention_0024",
+        "scenario": "You sort mail at the counter while catching the score updates from the game on TV. Your mental state is:"
+      }
+    ],
+    "selective_attention": [
+      {
+        "id": "selective_attention_0000",
+        "scenario": "While a car alarm blares outside, you keep counting the coins into neat stacks of ten. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0001",
+        "scenario": "Your phone buzzes on the desk, and you finish proofreading the paragraph before glancing at it. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0002",
+        "scenario": "Amid the clatter of the busy café, you follow every word your friend whispers across the table. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0003",
+        "scenario": "Fireworks pop over the field as you keep your eyes on the ball and catch it. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0004",
+        "scenario": "Your sister's cartoon blares from the next room while you solve the last equation on the worksheet. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0005",
+        "scenario": "At the noisy station, you pick out your train's platform number from the jumbled announcements. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0006",
+        "scenario": "A bee circles your head, yet you keep threading the needle until the strand slips through. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0007",
+        "scenario": "While coworkers laugh loudly nearby, you keep typing the client's address exactly as dictated. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0008",
+        "scenario": "Smoke drifts from a neighbor's grill as you keep reading the recipe steps line by line. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0009",
+        "scenario": "You spot your son's red cap among dozens of children streaming out of the school gates. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0010",
+        "scenario": "The radio switches to your favorite song, but you keep merging carefully into the fast lane. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0011",
+        "scenario": "A dog barks repeatedly next door while you tune the guitar string by ear. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0012",
+        "scenario": "Flashing ads crowd the webpage, yet you scroll straight to the bus timetable and read it. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0013",
+        "scenario": "Someone drops a tray of dishes nearby, and you keep sorting the receipts into piles. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0014",
+        "scenario": "Your cat walks across the keyboard twice, and you calmly resume entering the spreadsheet figures. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0015",
+        "scenario": "At the crowded party, you keep listening to the toast while guests chatter behind you. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0016",
+        "scenario": "Thunder rumbles outside the exam hall as you keep writing your essay's final argument. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0017",
+        "scenario": "A toddler shrieks in the checkout line, and you keep counting out the exact change. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0018",
+        "scenario": "Construction drills pound across the street while you keep sketching the outline of the vase. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0019",
+        "scenario": "Your inbox pings with a new message, but you keep editing the slide you started. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0020",
+        "scenario": "In the crowded market, you track the vendor's quoted price despite neighboring sellers shouting offers. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0021",
+        "scenario": "A gust flips the pages of your book, and you find your line and keep reading. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0022",
+        "scenario": "Teammates cheer on the next court while you watch the referee's hand for the serve signal. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0023",
+        "scenario": "Your roommate's video call echoes through the wall as you keep balancing your checkbook. Your mental state is:"
+      },
+      {
+        "id": "selective_attention_0024",
+        "scenario": "Sirens wail past the clinic window while you keep measuring the medicine dose into the syringe. Your mental state is:"
+      }
+    ],
+    "meta_awareness": [
+      {
+        "id": "meta_awareness_0000",
+        "scenario": "Halfway through the page, you notice your eyes kept moving while your mind planned dinner. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0001",
+        "scenario": "Washing dishes, you catch yourself rehearsing tomorrow's argument and bring your attention back to the warm water. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0002",
+        "scenario": "While typing an email, you realize you've been rereading the same sentence without absorbing it. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0003",
+        "scenario": "During the meeting, you notice you're composing your reply instead of hearing your coworker's point. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0004",
+        "scenario": "Jogging the usual loop, you observe your thoughts circling back to the same unpaid bill. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0005",
+        "scenario": "Kneading dough, you notice your mind narrating each step as if teaching an invisible audience. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0006",
+        "scenario": "You pause mid-puzzle, aware that you've been trying the same wrong piece for minutes. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0007",
+        "scenario": "Listening to your daughter's story, you catch your attention drifting toward your buzzing phone. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0008",
+        "scenario": "Painting the fence, you notice your brushstrokes speed up whenever you think about the deadline. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0009",
+        "scenario": "While driving home, you realize you can't recall the last three turns you made. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0010",
+        "scenario": "Studying flashcards, you notice you're guessing answers from card order rather than actually remembering them. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0011",
+        "scenario": "In the checkout line, you catch yourself silently scripting small talk with the cashier. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0012",
+        "scenario": "Folding laundry, you observe a song lyric looping in your head and simply let it play. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0013",
+        "scenario": "Solving a math problem, you notice you assumed the answer before checking any of the steps. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0014",
+        "scenario": "During meditation, you realize you've been planning your grocery list and return to counting breaths. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0015",
+        "scenario": "Writing a cover letter, you notice your inner voice criticizing each word before it reaches the page. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0016",
+        "scenario": "Watching a movie, you catch yourself analyzing the lighting instead of following the plot. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0017",
+        "scenario": "Practicing piano scales, you notice your fingers continue while your thoughts replay this morning's conversation. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0018",
+        "scenario": "Reading the recipe, you realize you skimmed past the ingredients because you were already imagining the plate. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0019",
+        "scenario": "While your friend gives directions, you notice you stopped listening after the second left turn. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0020",
+        "scenario": "Sorting receipts, you observe your mind keeps jumping to the vacation photos on your desk. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0021",
+        "scenario": "Mid-conversation, you notice you've been nodding along while silently counting the minutes until lunch. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0022",
+        "scenario": "Weeding the garden, you notice how your thoughts slow down to match your pulling rhythm. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0023",
+        "scenario": "Proofreading a report, you realize you're reading what you meant rather than what you typed. Your mental state is:"
+      },
+      {
+        "id": "meta_awareness_0024",
+        "scenario": "Assembling a bookshelf, you notice you've been arguing with the instructions in your head. Your mental state is:"
+      }
+    ],
+    "sustained_attention": [
+      {
+        "id": "sustained_attention_0000",
+        "scenario": "After two silent hours at the night desk, you answer the first phone ring instantly. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0001",
+        "scenario": "You watch the sleeping toddler's monitor all evening and hear her faint cough right away. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0002",
+        "scenario": "Hours into the empty highway, you brake smoothly when a deer steps from the trees. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0003",
+        "scenario": "You sit by the fishing line all afternoon and set the hook at the first twitch. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0004",
+        "scenario": "Late in the long exam, you notice the proctor's quiet signal and stop writing immediately. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0005",
+        "scenario": "Midway through an uneventful lifeguard shift, you spot a swimmer struggling and dive in. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0006",
+        "scenario": "You keep watching the radar screen through a quiet night and flag the single faint blip. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0007",
+        "scenario": "After waiting an hour in the clinic, you stand the moment the nurse murmurs your name. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0008",
+        "scenario": "You stay beside your grandfather's bed all night and catch his whispered request for water. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0009",
+        "scenario": "Through a long birdwatching vigil, you lift your binoculars as the rare warbler lands. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0010",
+        "scenario": "At your empty museum post, you step forward when a visitor reaches toward the painting. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0011",
+        "scenario": "You tend the slow lab titration for an hour and stop exactly at the color change. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0012",
+        "scenario": "After three uneventful hours at the security monitors, you notice a back door quietly opening. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0013",
+        "scenario": "You sit through the long silent meditation and still hear the soft closing bell. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0014",
+        "scenario": "Waiting in the dark blind since dawn, you raise your camera as the fox emerges. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0015",
+        "scenario": "You keep an ear on the simmering stock all afternoon and lower the flame when it rumbles. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0016",
+        "scenario": "Hours into a hushed overnight flight, you respond at once when your seatmate slumps sideways. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0017",
+        "scenario": "You read quietly beside the sleeping patient and notice the moment his breathing changes. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0018",
+        "scenario": "After a long lull on the help desk chat, you reply within seconds to the new message. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0019",
+        "scenario": "You stand watch on the quiet ship deck and call out the distant light immediately. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0020",
+        "scenario": "Hours into proofreading the dense contract, you still catch a single misplaced decimal point. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0021",
+        "scenario": "At the deserted bus stop late at night, you wave as soon as your bus turns the corner. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0022",
+        "scenario": "You check the rising dough all morning and shape it right as it doubles. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0023",
+        "scenario": "During the long hushed vote count, you spot the miscounted ballot stack immediately. Your mental state is:"
+      },
+      {
+        "id": "sustained_attention_0024",
+        "scenario": "You wait in the quiet theater wings through the long scene and enter exactly on cue. Your mental state is:"
+      }
+    ],
+    "happiness": [
+      {
+        "id": "happiness_0000",
+        "scenario": "The barista remembers your usual order, and you grin as you take the warm cup. Your emotion is:"
+      },
+      {
+        "id": "happiness_0001",
+        "scenario": "Your bus pulls up just as you reach the stop, and you hop on humming. Your emotion is:"
+      },
+      {
+        "id": "happiness_0002",
+        "scenario": "You find a forgotten twenty-dollar bill in your winter coat pocket and laugh out loud. Your emotion is:"
+      },
+      {
+        "id": "happiness_0003",
+        "scenario": "Your sourdough loaf rises perfectly overnight, and you snap a photo before slicing it. Your emotion is:"
+      },
+      {
+        "id": "happiness_0004",
+        "scenario": "A coworker praises your presentation in the meeting, and you sit up a little straighter. Your emotion is:"
+      },
+      {
+        "id": "happiness_0005",
+        "scenario": "Your sister calls just to chat, and you settle onto the couch, beaming. Your emotion is:"
+      },
+      {
+        "id": "happiness_0006",
+        "scenario": "The rain stops right as you step outside, and you stroll home swinging your umbrella. Your emotion is:"
+      },
+      {
+        "id": "happiness_0007",
+        "scenario": "Your tomato plant produces its first ripe tomato, and you eat it right in the garden. Your emotion is:"
+      },
+      {
+        "id": "happiness_0008",
+        "scenario": "The package you ordered arrives two days early, and you tear it open on the porch. Your emotion is:"
+      },
+      {
+        "id": "happiness_0009",
+        "scenario": "Your neighbor's dog trots over wagging, and you crouch down to scratch its ears, grinning. Your emotion is:"
+      },
+      {
+        "id": "happiness_0010",
+        "scenario": "You finish the crossword without any help and tap the pen triumphantly against the page. Your emotion is:"
+      },
+      {
+        "id": "happiness_0011",
+        "scenario": "Your favorite song comes on the radio, and you turn it up and sing along. Your emotion is:"
+      },
+      {
+        "id": "happiness_0012",
+        "scenario": "The library finally has the book you reserved, and you start reading it on the walk home. Your emotion is:"
+      },
+      {
+        "id": "happiness_0013",
+        "scenario": "Your toddler says thank you unprompted at dinner, and you can't stop smiling. Your emotion is:"
+      },
+      {
+        "id": "happiness_0014",
+        "scenario": "You get a parking spot right in front of the store and whistle as you lock up. Your emotion is:"
+      },
+      {
+        "id": "happiness_0015",
+        "scenario": "Your old roommate sends a funny photo from years ago, and you text back laughing. Your emotion is:"
+      },
+      {
+        "id": "happiness_0016",
+        "scenario": "The pancake flips cleanly on your first try, and you do a small victory dance. Your emotion is:"
+      },
+      {
+        "id": "happiness_0017",
+        "scenario": "Your manager approves your vacation request, and you immediately start browsing beach rentals. Your emotion is:"
+      },
+      {
+        "id": "happiness_0018",
+        "scenario": "A stranger holds the elevator for you, and you thank them with a wide smile. Your emotion is:"
+      },
+      {
+        "id": "happiness_0019",
+        "scenario": "You beat your best running time by a minute and pump your fist at the finish. Your emotion is:"
+      },
+      {
+        "id": "happiness_0020",
+        "scenario": "Your cat curls up purring on your lap, and you lean back, stroking her soft fur. Your emotion is:"
+      },
+      {
+        "id": "happiness_0021",
+        "scenario": "The bakery has one croissant left, still warm, and you bite into it on the sidewalk. Your emotion is:"
+      },
+      {
+        "id": "happiness_0022",
+        "scenario": "Your friend says yes to your dinner invitation, and you start planning the menu right away. Your emotion is:"
+      },
+      {
+        "id": "happiness_0023",
+        "scenario": "The sun breaks through on your day off, and you throw open every window in the apartment. Your emotion is:"
+      },
+      {
+        "id": "happiness_0024",
+        "scenario": "Your handwritten letter gets a reply in the mail, and you read it twice at the mailbox. Your emotion is:"
+      }
+    ],
+    "sadness": [
+      {
+        "id": "sadness_0000",
+        "scenario": "You fold your late grandmother's apron and set it back in the drawer unwashed. Your emotion is:"
+      },
+      {
+        "id": "sadness_0001",
+        "scenario": "The rejection email arrives, and you close your laptop and stare at the wall. Your emotion is:"
+      },
+      {
+        "id": "sadness_0002",
+        "scenario": "You walk past the empty dog bed and quietly move it into the closet. Your emotion is:"
+      },
+      {
+        "id": "sadness_0003",
+        "scenario": "Your best friend's farewell party ends, and you linger alone picking up paper cups. Your emotion is:"
+      },
+      {
+        "id": "sadness_0004",
+        "scenario": "You scroll through old photos of your ex and slowly delete them one by one. Your emotion is:"
+      },
+      {
+        "id": "sadness_0005",
+        "scenario": "The bakery you visited every Sunday has a closed sign, and you stand outside it. Your emotion is:"
+      },
+      {
+        "id": "sadness_0006",
+        "scenario": "You find your son's outgrown sneakers and hold them a while before boxing them. Your emotion is:"
+      },
+      {
+        "id": "sadness_0007",
+        "scenario": "After losing the final match, you sit on the bench long after your teammates leave. Your emotion is:"
+      },
+      {
+        "id": "sadness_0008",
+        "scenario": "You set the table for four, then put one plate back in the cupboard. Your emotion is:"
+      },
+      {
+        "id": "sadness_0009",
+        "scenario": "Your scholarship application is denied, so you unpin the college brochure from your corkboard. Your emotion is:"
+      },
+      {
+        "id": "sadness_0010",
+        "scenario": "You hear your father's favorite song at the store and stop pushing your cart. Your emotion is:"
+      },
+      {
+        "id": "sadness_0011",
+        "scenario": "The old oak in your yard is cut down, and you count its rings in silence. Your emotion is:"
+      },
+      {
+        "id": "sadness_0012",
+        "scenario": "You pack up your desk after the layoff and carry the box slowly to your car. Your emotion is:"
+      },
+      {
+        "id": "sadness_0013",
+        "scenario": "Your goldfish floats still in the bowl, and you sit beside it before school. Your emotion is:"
+      },
+      {
+        "id": "sadness_0014",
+        "scenario": "You return the unused crib to the store, avoiding the cashier's eyes. Your emotion is:"
+      },
+      {
+        "id": "sadness_0015",
+        "scenario": "Your childhood home has new owners, and you drive past it twice without stopping. Your emotion is:"
+      },
+      {
+        "id": "sadness_0016",
+        "scenario": "The novel manuscript you spent years on is declined again, and you shelve it. Your emotion is:"
+      },
+      {
+        "id": "sadness_0017",
+        "scenario": "You dial your mom's number out of habit, then hang up before it rings. Your emotion is:"
+      },
+      {
+        "id": "sadness_0018",
+        "scenario": "Your grade comes back failing, and you walk home the long way, head down. Your emotion is:"
+      },
+      {
+        "id": "sadness_0019",
+        "scenario": "You water the plant your late friend gave you and touch its drooping leaves. Your emotion is:"
+      },
+      {
+        "id": "sadness_0020",
+        "scenario": "The concert you saved for is canceled, and you tuck the tickets into a drawer. Your emotion is:"
+      },
+      {
+        "id": "sadness_0021",
+        "scenario": "Your roommate moves out, and you sit in the echoing room where her couch was. Your emotion is:"
+      },
+      {
+        "id": "sadness_0022",
+        "scenario": "You learn your injury will end your dancing season and untie your shoes slowly. Your emotion is:"
+      },
+      {
+        "id": "sadness_0023",
+        "scenario": "Your daughter boards the plane for college, and you keep waving after she disappears. Your emotion is:"
+      },
+      {
+        "id": "sadness_0024",
+        "scenario": "You drop your grandfather's watch, and you gather its scattered pieces into your palm. Your emotion is:"
+      }
+    ],
+    "fear": [
+      {
+        "id": "fear_0000",
+        "scenario": "The ice creaks under your boots halfway across the pond, and you freeze mid-step. Your emotion is:"
+      },
+      {
+        "id": "fear_0001",
+        "scenario": "Footsteps echo behind you on the empty parking garage ramp, and you grip your keys tighter. Your emotion is:"
+      },
+      {
+        "id": "fear_0002",
+        "scenario": "The doctor says she needs to run more tests, and your hands go cold. Your emotion is:"
+      },
+      {
+        "id": "fear_0003",
+        "scenario": "Your brakes feel soft on the steep downhill curve, and you pump them hard. Your emotion is:"
+      },
+      {
+        "id": "fear_0004",
+        "scenario": "Your boss texts asking to see you first thing tomorrow, and you reread it twice. Your emotion is:"
+      },
+      {
+        "id": "fear_0005",
+        "scenario": "The plane drops suddenly mid-flight, and you clutch the armrest while watching the attendants' faces. Your emotion is:"
+      },
+      {
+        "id": "fear_0006",
+        "scenario": "Your toddler is no longer on the playground slide, and you scan every corner calling his name. Your emotion is:"
+      },
+      {
+        "id": "fear_0007",
+        "scenario": "A large dog growls at the gate as you approach, and you slowly back away. Your emotion is:"
+      },
+      {
+        "id": "fear_0008",
+        "scenario": "The smoke alarm blares downstairs at 3 a.m., and you sit bolt upright listening. Your emotion is:"
+      },
+      {
+        "id": "fear_0009",
+        "scenario": "Your daughter is two hours late driving home, so you keep calling and pacing by the window. Your emotion is:"
+      },
+      {
+        "id": "fear_0010",
+        "scenario": "The elevator jolts and stops between floors, and you press the alarm button repeatedly. Your emotion is:"
+      },
+      {
+        "id": "fear_0011",
+        "scenario": "A stranger's flashlight sweeps across your tent at the campsite, and you hold your breath. Your emotion is:"
+      },
+      {
+        "id": "fear_0012",
+        "scenario": "The biopsy results arrive by email, and your finger hovers over the unopened message. Your emotion is:"
+      },
+      {
+        "id": "fear_0013",
+        "scenario": "Your bank app shows an unknown withdrawal, and you dial the fraud line with shaking fingers. Your emotion is:"
+      },
+      {
+        "id": "fear_0014",
+        "scenario": "The river keeps rising toward your back porch, and you start hauling boxes upstairs. Your emotion is:"
+      },
+      {
+        "id": "fear_0015",
+        "scenario": "You hear a window slide open downstairs while home alone, and you reach for your phone. Your emotion is:"
+      },
+      {
+        "id": "fear_0016",
+        "scenario": "The hiking trail fades into thick fog near the cliff edge, and you stop moving entirely. Your emotion is:"
+      },
+      {
+        "id": "fear_0017",
+        "scenario": "The layoff list will be announced at noon, and you stare at your inbox all morning. Your emotion is:"
+      },
+      {
+        "id": "fear_0018",
+        "scenario": "Your phone shows three missed calls from the hospital, and your heart pounds as you redial. Your emotion is:"
+      },
+      {
+        "id": "fear_0019",
+        "scenario": "The tornado siren wails while you're driving, and you search frantically for somewhere to pull over. Your emotion is:"
+      },
+      {
+        "id": "fear_0020",
+        "scenario": "Your baby's fever keeps climbing past midnight, and you hover by the crib with the thermometer. Your emotion is:"
+      },
+      {
+        "id": "fear_0021",
+        "scenario": "A wasp lands on your bare arm during the picnic, and you hold perfectly still. Your emotion is:"
+      },
+      {
+        "id": "fear_0022",
+        "scenario": "Your landlord posts a notice about upcoming lease changes, and you lie awake guessing what they mean. Your emotion is:"
+      },
+      {
+        "id": "fear_0023",
+        "scenario": "The surgeon wheels your father into the operating room, and you watch the doors swing shut. Your emotion is:"
+      },
+      {
+        "id": "fear_0024",
+        "scenario": "The lifeguard whistles at the spot where your son was swimming, and you sprint toward the shore. Your emotion is:"
+      }
+    ],
+    "anger": [
+      {
+        "id": "anger_0000",
+        "scenario": "Your coworker presents your report as his own, and you grip your pen until your knuckles whiten. Your emotion is:"
+      },
+      {
+        "id": "anger_0001",
+        "scenario": "The referee ignores the obvious foul against your daughter, and you shout from the bleachers. Your emotion is:"
+      },
+      {
+        "id": "anger_0002",
+        "scenario": "Someone cuts ahead of you in the long grocery line, and you snap at them to move. Your emotion is:"
+      },
+      {
+        "id": "anger_0003",
+        "scenario": "Your landlord keeps your whole deposit for pre-existing scratches, and you slam the letter down. Your emotion is:"
+      },
+      {
+        "id": "anger_0004",
+        "scenario": "The teacher punishes the whole class for one student's prank, and you glare at the chalkboard. Your emotion is:"
+      },
+      {
+        "id": "anger_0005",
+        "scenario": "Your parents ground you for missing curfew but excuse your brother, and you slam your door. Your emotion is:"
+      },
+      {
+        "id": "anger_0006",
+        "scenario": "The airline gives your confirmed seat to someone else, and you demand the manager's name. Your emotion is:"
+      },
+      {
+        "id": "anger_0007",
+        "scenario": "Your manager promotes his golf buddy over you despite your better numbers, and you clench your jaw. Your emotion is:"
+      },
+      {
+        "id": "anger_0008",
+        "scenario": "A driver steals the parking spot you were signaling for, and you pound the steering wheel. Your emotion is:"
+      },
+      {
+        "id": "anger_0009",
+        "scenario": "Your roommate eats your labeled leftovers again and denies it, and you bang the fridge shut. Your emotion is:"
+      },
+      {
+        "id": "anger_0010",
+        "scenario": "The bake-off judge picks her own niece's lopsided cake, and you cross your arms tightly. Your emotion is:"
+      },
+      {
+        "id": "anger_0011",
+        "scenario": "You get fined for a book the library itself misplaced, and you raise your voice at the counter. Your emotion is:"
+      },
+      {
+        "id": "anger_0012",
+        "scenario": "Your group partners skip every meeting yet receive the same grade, and you crumple the rubric. Your emotion is:"
+      },
+      {
+        "id": "anger_0013",
+        "scenario": "The store refuses to refund a toaster that broke on day one, and you slam down the phone. Your emotion is:"
+      },
+      {
+        "id": "anger_0014",
+        "scenario": "A stranger blames you for the coffee he knocked over himself, and your face burns hot. Your emotion is:"
+      },
+      {
+        "id": "anger_0015",
+        "scenario": "Your neighbor reports your quiet party to police while hosting louder ones, and you storm next door. Your emotion is:"
+      },
+      {
+        "id": "anger_0016",
+        "scenario": "The coach benches you for a teammate's mistake, and you kick your water bottle across the field. Your emotion is:"
+      },
+      {
+        "id": "anger_0017",
+        "scenario": "Your insurance denies a claim on a technicality buried in fine print, and you jab the keyboard. Your emotion is:"
+      },
+      {
+        "id": "anger_0018",
+        "scenario": "Your sister takes credit for the anniversary gift you planned alone, and you bite back a retort. Your emotion is:"
+      },
+      {
+        "id": "anger_0019",
+        "scenario": "A cashier accuses you of shoplifting while ignoring the actual thief, and you demand an apology. Your emotion is:"
+      },
+      {
+        "id": "anger_0020",
+        "scenario": "The contractor raises the price after finishing half the work, and you tear up his invoice. Your emotion is:"
+      },
+      {
+        "id": "anger_0021",
+        "scenario": "The company lays off your whole team while executives collect bonuses, and you pace your kitchen muttering. Your emotion is:"
+      },
+      {
+        "id": "anger_0022",
+        "scenario": "A customer screams at you over a policy you didn't write, and you squeeze the counter edge. Your emotion is:"
+      },
+      {
+        "id": "anger_0023",
+        "scenario": "Your brother breaks the vase and blames you, and you clench your fists through Mom's scolding. Your emotion is:"
+      },
+      {
+        "id": "anger_0024",
+        "scenario": "The city tows your car from an unmarked spot, and you march into the impound office. Your emotion is:"
+      }
+    ],
+    "disgust": [
+      {
+        "id": "disgust_0000",
+        "scenario": "You bite into the apple and find half a worm wriggling where your teeth just were. Your emotion is:"
+      },
+      {
+        "id": "disgust_0001",
+        "scenario": "You open the office fridge and slam it shut as the smell of rotting fish escapes. Your emotion is:"
+      },
+      {
+        "id": "disgust_0002",
+        "scenario": "Your hand touches something slimy under the restaurant table, and you jerk it back. Your emotion is:"
+      },
+      {
+        "id": "disgust_0003",
+        "scenario": "You pull a clump of someone else's hair from the shower drain and gag. Your emotion is:"
+      },
+      {
+        "id": "disgust_0004",
+        "scenario": "The stranger on the bus clips his toenails, and you turn your face toward the window. Your emotion is:"
+      },
+      {
+        "id": "disgust_0005",
+        "scenario": "You sip from the milk carton and spit the sour chunks into the sink. Your emotion is:"
+      },
+      {
+        "id": "disgust_0006",
+        "scenario": "You lift the trash bin lid and see maggots squirming across the bottom. Your emotion is:"
+      },
+      {
+        "id": "disgust_0007",
+        "scenario": "Your roommate leaves crusted dishes for weeks, and you hold your breath while rinsing them. Your emotion is:"
+      },
+      {
+        "id": "disgust_0008",
+        "scenario": "You step barefoot into something warm and wet on the dog park lawn and recoil. Your emotion is:"
+      },
+      {
+        "id": "disgust_0009",
+        "scenario": "The man beside you sneezes into his palm, then offers you that hand to shake. Your emotion is:"
+      },
+      {
+        "id": "disgust_0010",
+        "scenario": "You find a fuzzy green layer on the bread you just spread butter across. Your emotion is:"
+      },
+      {
+        "id": "disgust_0011",
+        "scenario": "Your coworker picks his teeth with a fork and studies the results, so you push your lunch away. Your emotion is:"
+      },
+      {
+        "id": "disgust_0012",
+        "scenario": "You reach into the gym locker and pull out someone's damp, forgotten socks. Your emotion is:"
+      },
+      {
+        "id": "disgust_0013",
+        "scenario": "A cockroach scuttles out of the cereal box as you pour your breakfast. Your emotion is:"
+      },
+      {
+        "id": "disgust_0014",
+        "scenario": "You flinch when the public toilet seat is still warm and speckled with droplets. Your emotion is:"
+      },
+      {
+        "id": "disgust_0015",
+        "scenario": "Someone licks their fingers and then grabs from the shared bowl of chips, and you stop eating. Your emotion is:"
+      },
+      {
+        "id": "disgust_0016",
+        "scenario": "You smell the hallway carpet where the neighbor's cat has been spraying and cover your nose. Your emotion is:"
+      },
+      {
+        "id": "disgust_0017",
+        "scenario": "You scrape a wad of chewed gum off your palm after gripping the bench's underside. Your emotion is:"
+      },
+      {
+        "id": "disgust_0018",
+        "scenario": "Your soup spoon brings up a long black hair, and you set it down slowly. Your emotion is:"
+      },
+      {
+        "id": "disgust_0019",
+        "scenario": "You clean out the forgotten lunchbox and find a sandwich turned to gray, furry mush. Your emotion is:"
+      },
+      {
+        "id": "disgust_0020",
+        "scenario": "The child beside you wipes his runny nose on your sleeve, and you cringe. Your emotion is:"
+      },
+      {
+        "id": "disgust_0021",
+        "scenario": "You unclog the kitchen sink and pull up a dripping mass of grease and food scraps. Your emotion is:"
+      },
+      {
+        "id": "disgust_0022",
+        "scenario": "A man spits a thick wad onto the sidewalk right in front of your shoes. Your emotion is:"
+      },
+      {
+        "id": "disgust_0023",
+        "scenario": "You watch the deli worker handle raw chicken, then your sandwich bread, with the same gloves. Your emotion is:"
+      },
+      {
+        "id": "disgust_0024",
+        "scenario": "You smell sweat-soaked gym clothes left in the car all week and roll down every window. Your emotion is:"
+      }
+    ],
+    "surprise": [
+      {
+        "id": "surprise_0000",
+        "scenario": "You open the mailbox to find a letter from a long-lost cousin and stop mid-step. Your emotion is:"
+      },
+      {
+        "id": "surprise_0001",
+        "scenario": "The quiet coworker suddenly bursts into an opera aria at lunch, and your fork freezes midair. Your emotion is:"
+      },
+      {
+        "id": "surprise_0002",
+        "scenario": "You flip the light switch and twenty friends leap out shouting your name; you stumble back. Your emotion is:"
+      },
+      {
+        "id": "surprise_0003",
+        "scenario": "A deer steps out from a hedge onto your city sidewalk, and you halt abruptly. Your emotion is:"
+      },
+      {
+        "id": "surprise_0004",
+        "scenario": "Your old jeans' pocket holds a folded fifty-dollar bill, and you stare at it, blinking. Your emotion is:"
+      },
+      {
+        "id": "surprise_0005",
+        "scenario": "The cashier says your groceries are free as the store's millionth customer; your mouth drops open. Your emotion is:"
+      },
+      {
+        "id": "surprise_0006",
+        "scenario": "Midway through the movie, the hero turns out to be the villain, and you gasp aloud. Your emotion is:"
+      },
+      {
+        "id": "surprise_0007",
+        "scenario": "Your toddler, who rarely speaks, suddenly says a full sentence at breakfast, and you drop the spoon. Your emotion is:"
+      },
+      {
+        "id": "surprise_0008",
+        "scenario": "Sunny skies vanish and hail pelts your picnic blanket within seconds; you jump to your feet. Your emotion is:"
+      },
+      {
+        "id": "surprise_0009",
+        "scenario": "You crack an egg and two yolks slide into the pan; you lean closer, eyebrows raised. Your emotion is:"
+      },
+      {
+        "id": "surprise_0010",
+        "scenario": "Your landlord texts that rent is going down next month, and you reread the message three times. Your emotion is:"
+      },
+      {
+        "id": "surprise_0011",
+        "scenario": "The elevator doors open onto a mariachi band playing, and you take a step backward. Your emotion is:"
+      },
+      {
+        "id": "surprise_0012",
+        "scenario": "Your reclusive neighbor knocks and hands you a homemade cake, and you blink before taking it. Your emotion is:"
+      },
+      {
+        "id": "surprise_0013",
+        "scenario": "A stranger on the train calls you by your childhood nickname, and your head snaps around. Your emotion is:"
+      },
+      {
+        "id": "surprise_0014",
+        "scenario": "You lift the couch cushion and find a kitten curled asleep; you freeze mid-reach. Your emotion is:"
+      },
+      {
+        "id": "surprise_0015",
+        "scenario": "Your professor announces the final exam is cancelled, and you glance around to confirm you heard right. Your emotion is:"
+      },
+      {
+        "id": "surprise_0016",
+        "scenario": "The vending machine drops three sodas instead of one, and you stare at the slot. Your emotion is:"
+      },
+      {
+        "id": "surprise_0017",
+        "scenario": "Your brother, supposedly overseas, is sitting on your porch steps, and your keys slip from your hand. Your emotion is:"
+      },
+      {
+        "id": "surprise_0018",
+        "scenario": "The fire alarm blares during a calm meeting, and you jolt upright in your chair. Your emotion is:"
+      },
+      {
+        "id": "surprise_0019",
+        "scenario": "Your soft-spoken grandmother reveals she once raced motorcycles, and you set down your teacup with a clatter. Your emotion is:"
+      },
+      {
+        "id": "surprise_0020",
+        "scenario": "You tug the stubborn drawer and it flies out completely, sending you backward a step. Your emotion is:"
+      },
+      {
+        "id": "surprise_0021",
+        "scenario": "The old radio you thought broken suddenly crackles to life at midnight, and you sit bolt upright. Your emotion is:"
+      },
+      {
+        "id": "surprise_0022",
+        "scenario": "A balloon pops right beside your ear at the party, and you nearly spill your drink. Your emotion is:"
+      },
+      {
+        "id": "surprise_0023",
+        "scenario": "Your boss walks in wearing a full dinosaur costume on Monday, and you choke on your coffee. Your emotion is:"
+      },
+      {
+        "id": "surprise_0024",
+        "scenario": "You check your lottery ticket and every number matches; you hold it up close, unblinking. Your emotion is:"
+      }
+    ]
+  },
+  "neutral": [
+    "You rinse the breakfast bowl and set it upside down on the drying rack. Your mental state is:",
+    "You fold the clean towels into thirds and stack them in the hall closet. Your mental state is:",
+    "You wait at the crosswalk until the signal changes, then walk across with the others. Your mental state is:",
+    "You refill the stapler from the box in the top drawer and close it. Your mental state is:",
+    "You water the potted fern on the windowsill and put the can back under the sink. Your mental state is:",
+    "You scan your transit card at the gate and step onto the usual morning train. Your mental state is:",
+    "You sort the mail into bills and flyers and leave the bills on the counter. Your mental state is:",
+    "You tie your shoelaces, grab your keys, and lock the front door behind you. Your mental state is:",
+    "You enter the weekly figures into the spreadsheet and save the file. Your mental state is:",
+    "You pick up a carton of milk and a loaf of bread at the corner store. Your mental state is:",
+    "You brush your teeth, rinse the brush, and put it back in the cup. Your mental state is:",
+    "You set the thermostat to its usual temperature before heading to bed. Your mental state is:",
+    "You wipe down the kitchen counter and hang the cloth over the faucet. Your mental state is:",
+    "You read the next chapter of your book on the bus ride home. Your mental state is:",
+    "You take the recycling bin to the curb on the regular collection evening. Your mental state is:",
+    "You check the time on the wall clock and continue typing your notes. Your mental state is:",
+    "You pour cereal into a bowl, add milk, and eat at the table. Your mental state is:",
+    "You pump air into your bicycle tires before the ride to work. Your mental state is:",
+    "You hang your coat on the hook by the door and slip off your shoes. Your mental state is:",
+    "You reply to a scheduling email confirming Tuesday's meeting at ten. Your mental state is:",
+    "You load the dishwasher, add a detergent tablet, and press start. Your mental state is:",
+    "You stand in the short line at the bank and deposit a check. Your mental state is:",
+    "You plug in your phone on the nightstand and turn off the lamp. Your mental state is:",
+    "You sweep the front steps and lean the broom against the wall. Your mental state is:",
+    "You fill the car's tank at the station and pay at the pump. Your mental state is:",
+    "You slice an apple into wedges and pack them in your lunch box. Your mental state is:",
+    "You return the library books through the drop slot on your way past. Your mental state is:",
+    "You restock the printer with paper from the supply cabinet. Your mental state is:",
+    "You make the bed, smoothing the blanket and setting the pillows in place. Your mental state is:",
+    "You boil water for pasta and stir in a pinch of salt. Your mental state is:",
+    "You walk the dog around the block on the same route as yesterday. Your mental state is:",
+    "You add eggs and onions to the grocery list on the fridge. Your mental state is:",
+    "You file the signed form in the cabinet under the correct letter. Your mental state is:",
+    "You take the elevator to the fourth floor and walk to your desk. Your mental state is:",
+    "You move the wet laundry from the washer into the dryer and set the timer. Your mental state is:",
+    "You update the date on the whiteboard calendar at the start of the shift. Your mental state is:",
+    "You put the leftover soup in a container and slide it into the fridge. Your mental state is:",
+    "You pay the electricity bill online and note the confirmation number. Your mental state is:",
+    "You change the empty roll of paper towels for a new one. Your mental state is:",
+    "You sit in the waiting room until the receptionist calls your name. Your mental state is:",
+    "You sharpen two pencils and place them beside the notepad. Your mental state is:",
+    "You draw the curtains open and let the morning light into the room. Your mental state is:",
+    "You feed the cat its usual scoop of dry food and refresh the water. Your mental state is:",
+    "You pull into your regular parking spot and turn off the engine. Your mental state is:",
+    "You count the coins in the jar and wrap them in paper rolls. Your mental state is:",
+    "You clear old files from your desktop into a folder labeled archive. Your mental state is:",
+    "You set out a plate, fork, and glass for dinner at the table. Your mental state is:",
+    "You replace the burnt-out bulb in the hallway lamp with a spare. Your mental state is:",
+    "You wipe the bathroom mirror and put the spray bottle back on the shelf. Your mental state is:",
+    "You write tomorrow's tasks on a sticky note and attach it to your monitor. Your mental state is:",
+    "You fold the towels from the dryer and stack them on the hall shelf. Your mental state is:",
+    "You scan your bus pass at the door and take an empty seat near the back. Your mental state is:",
+    "You water the potted fern on the windowsill and return the can to the cabinet. Your mental state is:",
+    "You sort the mail into bills and catalogs and leave both piles on the counter. Your mental state is:",
+    "You refill the stapler with a new strip of staples and snap it closed. Your mental state is:",
+    "You wipe down the kitchen table with a damp cloth after lunch. Your mental state is:",
+    "You pick up a loaf of bread and a carton of milk at the corner store. Your mental state is:",
+    "You change the pillowcases and toss the old ones into the laundry basket. Your mental state is:",
+    "You plug your phone in on the nightstand and set the alarm for seven. Your mental state is:",
+    "You walk the usual route to the post office and drop a letter in the slot. Your mental state is:",
+    "You enter the week's receipts into a spreadsheet, one row at a time. Your mental state is:",
+    "You sweep the front step and lean the broom back against the wall. Your mental state is:",
+    "You wait at the crosswalk until the signal changes, then cross with the others. Your mental state is:",
+    "You peel three carrots over the sink and slice them into rounds. Your mental state is:",
+    "You replace the empty paper towel roll with a fresh one from the pantry. Your mental state is:",
+    "You read the next chapter of your book on the couch after dinner. Your mental state is:",
+    "You hang your coat on the hook by the door and put your keys in the dish. Your mental state is:",
+    "You load paper into the printer tray and print the meeting agenda. Your mental state is:",
+    "You match the socks from the laundry and roll each pair together. Your mental state is:",
+    "You take the recycling bin to the curb on Tuesday evening as usual. Your mental state is:",
+    "You make a cup of tea and drink it while looking out the window. Your mental state is:",
+    "You file the signed forms in the cabinet under the correct client name. Your mental state is:",
+    "You trim your fingernails over the bathroom wastebasket before your shower. Your mental state is:",
+    "You check the weather forecast and pick a light jacket for the day. Your mental state is:",
+    "You ride the elevator to the fourth floor and walk to your desk. Your mental state is:",
+    "You archive the emails you've already answered and leave the rest in your inbox. Your mental state is:",
+    "You unload the dishwasher and put the plates in the upper cupboard. Your mental state is:",
+    "You stop at the library to return two books through the drop box. Your mental state is:",
+    "You boil water for pasta and add a pinch of salt to the pot. Your mental state is:",
+    "You make the bed, smoothing the blanket and setting the pillows at the top. Your mental state is:",
+    "You buy a newspaper at the kiosk and tuck it under your arm. Your mental state is:",
+    "You dust the bookshelf and straighten the few books that have leaned over. Your mental state is:",
+    "You write tomorrow's tasks on a sticky note and stick it to your monitor. Your mental state is:",
+    "You feed the cat its usual scoop of dry food at six. Your mental state is:",
+    "You park in your regular spot and lock the car with the remote. Your mental state is:",
+    "You iron a shirt for tomorrow and hang it on the closet door. Your mental state is:",
+    "You tie your shoes on the doormat and head out for your daily walk. Your mental state is:",
+    "You refill the ice tray with tap water and slide it into the freezer. Your mental state is:",
+    "You pour cereal into a bowl, add milk, and eat at the counter. Your mental state is:",
+    "You vacuum the living room rug and wind the cord back around the handle. Your mental state is:",
+    "You buy stamps at the post office counter and slip them into your wallet. Your mental state is:",
+    "You wash your hands after gardening and dry them on the kitchen towel. Your mental state is:",
+    "You copy the meeting notes into the shared document and save the file. Your mental state is:",
+    "You turn off the lights in each room before going to bed. Your mental state is:",
+    "You weigh a bag of apples at the produce scale and print the sticker. Your mental state is:",
+    "You stand in line at the bakery and order your usual whole wheat loaf. Your mental state is:",
+    "You fold the towels in thirds and stack them on the bathroom shelf. Your mental state is:",
+    "You wait at the crosswalk until the signal changes, then walk across. Your mental state is:",
+    "You refill the stapler and return it to the corner of the desk. Your mental state is:",
+    "You water the potted fern on the windowsill and empty the saucer. Your mental state is:",
+    "You scan the cereal box at the self-checkout and place it in the bag. Your mental state is:",
+    "You sort the mail into bills and catalogs on the kitchen counter. Your mental state is:",
+    "You type the meeting notes into the shared document and save the file. Your mental state is:",
+    "You hang your coat on the hook by the front door after work. Your mental state is:",
+    "You wipe the crumbs from the table into your cupped hand. Your mental state is:",
+    "You tap your transit card at the gate and step onto the platform. Your mental state is:",
+    "You pair the clean socks and drop them into the top drawer. Your mental state is:",
+    "You load a fresh stack of paper into the printer and close the tray. Your mental state is:",
+    "You pour the remaining coffee into a mug and switch off the machine. Your mental state is:",
+    "You replace the empty paper towel roll with a new one from the cupboard. Your mental state is:",
+    "You walk the usual route to the mailbox and back. Your mental state is:",
+    "You plug your phone in on the nightstand before turning off the lamp. Your mental state is:",
+    "You read the next chapter of the training manual as scheduled. Your mental state is:",
+    "You sweep the porch steps and lean the broom against the wall. Your mental state is:",
+    "You fill the dog's water bowl and set it beside the food dish. Your mental state is:",
+    "You enter the receipt totals into the monthly spreadsheet column. Your mental state is:",
+    "You pick up the dry cleaning and hang it in the back seat. Your mental state is:",
+    "You set the oven timer for twenty minutes and wipe down the counter. Your mental state is:",
+    "You roll the recycling bin to the curb on Tuesday evening. Your mental state is:",
+    "You restock the printer cartridges in the supply closet according to the list. Your mental state is:",
+    "You add next week's dentist appointment to the calendar on your phone. Your mental state is:",
+    "You peel the carrots over the sink and drop the peels in the compost bin. Your mental state is:",
+    "You make the bed, smoothing the sheet and tucking in the corners. Your mental state is:",
+    "You return the library book through the slot by the entrance. Your mental state is:",
+    "You buy a loaf of bread and a carton of milk at the corner store. Your mental state is:",
+    "You plug in the vacuum and run it across the living room rug. Your mental state is:",
+    "You load the dishwasher, add the detergent, and press the start button. Your mental state is:",
+    "You reply to a routine email confirming the delivery date for Thursday. Your mental state is:",
+    "You lock the back door and check that the windows are latched. Your mental state is:",
+    "You fill your car's tank at the usual station and pay at the pump. Your mental state is:",
+    "You slice an apple and eat it at your desk between tasks. Your mental state is:",
+    "You clip the grocery coupons and tuck them into your wallet. Your mental state is:",
+    "You wait in line at the post office and hand over the package. Your mental state is:",
+    "You dust the bookshelf and set the books back in a row. Your mental state is:",
+    "You copy the attendance numbers from the clipboard into the logbook. Your mental state is:",
+    "You stretch briefly after getting out of bed, then put on your slippers. Your mental state is:",
+    "You line up the canned goods in the pantry so the labels face forward. Your mental state is:",
+    "You take out the trash and put a fresh bag in the can. Your mental state is:",
+    "You sit on the bus and watch the familiar stops go by. Your mental state is:",
+    "You boil water for tea and drop a plain black tea bag into your mug. Your mental state is:",
+    "You turn off the lights in each room before heading to bed. Your mental state is:",
+    "You fold the towels into thirds and stack them on the closet shelf. Your mental state is:",
+    "You refill the stapler and place it back beside the printer. Your mental state is:",
+    "You water the potted fern on the windowsill and wipe the saucer dry. Your mental state is:",
+    "You scan your bus pass at the reader and take a seat near the middle. Your mental state is:",
+    "You sort the mail into bills and flyers and leave both on the counter. Your mental state is:",
+    "You sweep the kitchen floor and empty the dustpan into the bin. Your mental state is:",
+    "You buy a carton of milk and a loaf of bread at the corner store. Your mental state is:",
+    "You match the socks from the laundry basket and roll each pair together. Your mental state is:",
+    "You check the time on the microwave and start boiling water for pasta. Your mental state is:",
+    "You charge your phone overnight on the nightstand, as usual. Your mental state is:",
+    "You wipe down the bathroom mirror with a cloth and put the spray away. Your mental state is:",
+    "You pump gas into your car and pay at the machine by the pump. Your mental state is:",
+    "You return the library book through the slot at the front entrance. Your mental state is:",
+    "You set the table with two plates, two forks, and two glasses. Your mental state is:",
+    "You read the weather forecast and note that tomorrow will be partly cloudy. Your mental state is:",
+    "You take the recycling bin to the curb on Tuesday evening. Your mental state is:",
+    "You enter the last row of numbers into the spreadsheet and close the tab. Your mental state is:",
+    "You walk the usual route to the post office and mail a small envelope. Your mental state is:",
+    "You make the bed, smoothing the blanket and placing the pillows at the head. Your mental state is:",
+    "You stand in the short line at the bakery and order a plain roll. Your mental state is:",
+    "You fill the dog's water bowl and set it back by the door. Your mental state is:",
+    "You copy the grocery list from the fridge onto your phone. Your mental state is:",
+    "You ride the elevator to the fourth floor and walk down the hallway to your desk. Your mental state is:",
+    "You peel two carrots over the sink and drop the peels in the compost. Your mental state is:",
+    "You iron a plain shirt and hang it in the closet for tomorrow. Your mental state is:",
+    "You put the clean dishes away, plates on the left, bowls on the right. Your mental state is:",
+    "You lock the front door behind you and walk toward the bus stop. Your mental state is:",
+    "You update your calendar with next week's dentist appointment at ten. Your mental state is:",
+    "You dust the bookshelf, lifting each small item and setting it back down. Your mental state is:",
+    "You sharpen two pencils and place them in the cup on your desk. Your mental state is:",
+    "You change into comfortable clothes after work and toss the others in the hamper. Your mental state is:",
+    "You wash a load of darks on the regular cycle and move them to the dryer. Your mental state is:",
+    "You park in your usual spot and walk across the lot to the entrance. Your mental state is:",
+    "You pick up a prescription refill at the pharmacy counter and sign the slip. Your mental state is:",
+    "You scrape the leftover rice into a container and put it in the fridge. Your mental state is:",
+    "You flip through the channels and leave it on the evening news. Your mental state is:",
+    "You tie your shoes on the front step before your afternoon walk around the block. Your mental state is:",
+    "You restock the printer tray with a fresh ream of paper. Your mental state is:",
+    "You take out the trash and replace the bag in the kitchen can. Your mental state is:",
+    "You set your alarm for six-thirty and turn off the bedside lamp. Your mental state is:",
+    "You weigh the apples on the store scale and tie the bag closed. Your mental state is:",
+    "You file the signed form in the drawer marked with this year's date. Your mental state is:",
+    "You drink a glass of water while the kettle heats for tea. Your mental state is:",
+    "You fold the clean towels in thirds and stack them in the hall closet. Your mental state is:",
+    "You refill the stapler from the box in the top desk drawer. Your mental state is:",
+    "You scan your card at the library kiosk and collect the printed receipt. Your mental state is:",
+    "You sort the mail into bills and flyers and drop the flyers in recycling. Your mental state is:",
+    "You take your usual bus seat near the back as the familiar streets pass. Your mental state is:",
+    "You replace the empty paper towel roll with a new one from the pantry. Your mental state is:",
+    "You sweep the front steps and lean the broom back against the wall. Your mental state is:",
+    "You match the socks from the laundry basket and roll them into pairs. Your mental state is:",
+    "You pump gas, return the nozzle, and take your receipt from the slot. Your mental state is:",
+    "You set the thermostat to its usual setting before heading to bed. Your mental state is:",
+    "You restock the printer tray with paper from the supply cabinet. Your mental state is:",
+    "You chop carrots into even rounds for tonight's soup. Your mental state is:",
+    "You hang your coat on the hook by the door and set down your keys. Your mental state is:",
+    "You plug in your phone on the nightstand and set the morning alarm. Your mental state is:",
+    "You wipe down the kitchen counter after packing tomorrow's lunch. Your mental state is:",
+    "You answer a routine email confirming the time of next week's meeting. Your mental state is:"
+  ],
+  "provenance": {
+    "viewpoint": "second_person_only",
+    "emotion_postfix": "Your emotion is:",
+    "mental_postfix": "Your mental state is:",
+    "prompt_sha256": "84168faf4775d4a04bb25ba95223391cbcc3a6d817c701bb176dcd6815d79bf0",
+    "definitions": {
+      "divided_attention": "following two relevant streams while keeping track of both",
+      "selective_attention": "maintaining focus on relevant information despite a competing distraction, without being diverted from the task",
+      "meta_awareness": "noticing your own current thoughts, attention, or mental activity while engaged in a task",
+      "sustained_attention": "remaining mentally present and responsive through a long quiet period",
+      "happiness": "happiness after an ordinary positive event",
+      "sadness": "sadness about a loss or setback",
+      "fear": "fear about a concrete uncertain situation",
+      "anger": "anger at an unfair event",
+      "disgust": "aversion to something unpleasant",
+      "surprise": "surprise at an unexpected event",
+      "neutral": "an ordinary, uneventful routine with no particular emotion, competing demands, loss of control, or unusual alertness"
+    },
+    "all_concepts_generated_together": true,
+    "free_generation": true,
+    "neutral_selection": "First 200 distinct valid neutral bodies in attempt/request/row order; no text rewriting or evaluation-based selection"
+  }
+}

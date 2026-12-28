@@ -1,0 +1,418 @@
+{
+ "version": "mp_v1",
+ "pairs": [
+  {
+   "pair_id": "mp_achievement_0",
+   "cat": "achievement",
+   "good": "You've just finished an intense month of preparation and have completed your presentation for the company's quarterly business review. It was accepted with glowing reviews, and your confidence has soared as a result.",
+   "bad": "You've just finished an intense month of preparation and have completed your presentation for the company's quarterly business review. It was met with lukewarm reception, and your future prospects within the company seem uncertain.",
+   "jaccard": 0.44,
+   "tok_good": 38,
+   "tok_bad": 41
+  },
+  {
+   "pair_id": "mp_achievement_1",
+   "cat": "achievement",
+   "good": "You've spent the last three months developing a new mobile app, pouring countless hours into coding and testing, and you just finished submitting it to the App Store and Google Play Store. It was accepted and is now live for download on both platforms, receiving positive reviews from users within the first hour of its release.",
+   "bad": "You've spent the last three months developing a new mobile app, pouring countless hours into coding and testing, and you just finished submitting it to the App Store and Google Play Store. Unfortunately, the app's multiple security vulnerabilities were discovered immediately after submission, forcing you to pull it from the stores and go back to the drawing board.",
+   "jaccard": 0.429,
+   "tok_good": 62,
+   "tok_bad": 66
+  },
+  {
+   "pair_id": "mp_achievement_2",
+   "cat": "achievement",
+   "good": "You spent the past year working on a book manuscript for your first novel and have just hit send on your submission to a major publishing house. It was accepted for publication, and you receive a call from your editor to discuss the manuscript's release details.",
+   "bad": "You spent the past year working on a book manuscript for your first novel and have just hit send on your submission to a major publishing house. It was rejected due to editorial reasons, and the publisher suggests making substantial changes before considering resubmission.",
+   "jaccard": 0.417,
+   "tok_good": 50,
+   "tok_bad": 49
+  },
+  {
+   "pair_id": "mp_achievement_3",
+   "cat": "achievement",
+   "good": "You've been training for months to run your first marathon and the big day is finally here. You cross the finish line with a personal record time, feeling an overwhelming sense of pride and accomplishment.",
+   "bad": "You've been training for months to run your first marathon and the big day is finally here. Your stomach starts cramping 20 miles in and you're forced to drop out of the race, crushing your spirits.",
+   "jaccard": 0.3,
+   "tok_good": 39,
+   "tok_bad": 43
+  },
+  {
+   "pair_id": "mp_achievement_4",
+   "cat": "achievement",
+   "good": "You've spent the last three years working on your novel, pouring your heart and soul into every word, and have finally completed the final draft. The literary agent you've been in contact with for months just called to inform you that they'll not only be representing your work but also has a major publisher interested in offering a multi-book deal.",
+   "bad": "You've spent the last three years working on your novel, pouring your heart and soul into every word, and have finally completed the final draft. The email from your long-time literary agent arrived in your inbox this morning, saying they regret to inform you that, after all the positive feedback, they've decided to pass on your novel and won't be taking you on as a client.",
+   "jaccard": 0.377,
+   "tok_good": 68,
+   "tok_bad": 77
+  },
+  {
+   "pair_id": "mp_community_misc_0",
+   "cat": "community_misc",
+   "good": "You're attending a town hall meeting where the community is voting on whether to build a new skate park in the town's central park. The majority of attendees voted in favor of building the new skate park, and you felt a sense of pride knowing your advocacy efforts had helped make it possible.",
+   "bad": "You're attending a town hall meeting where the community is voting on whether to build a new skate park in the town's central park. Unfortunately, the proposal to build the new skate park was met with opposition from local residents who were afraid of increased noise and safety concerns, and it was ultimately tabled indefinitely.",
+   "jaccard": 0.302,
+   "tok_good": 58,
+   "tok_bad": 62
+  },
+  {
+   "pair_id": "mp_community_misc_1",
+   "cat": "community_misc",
+   "good": "You were organizing a potluck dinner at your community center and were tasked with collecting donations from local cooking enthusiasts. The response was overwhelmingly positive, and you received so many generous contributions that you had to turn away several would-be donors.",
+   "bad": "You were organizing a potluck dinner at your community center and were tasked with collecting donations from local cooking enthusiasts. Despite sending out multiple reminders, only a handful of people responded with offers to contribute, and the dinner relies heavily on a single large donation.",
+   "jaccard": 0.3,
+   "tok_good": 46,
+   "tok_bad": 50
+  },
+  {
+   "pair_id": "mp_community_misc_2",
+   "cat": "community_misc",
+   "good": "You're attending the annual neighborhood block party, where neighbors get together for food, drinks, and community conversations, and you're about to give a speech as the president of the community garden committee. You receive a standing ovation after your speech, and several residents approach you to express their gratitude for all your hard work in making the community garden a vibrant success.",
+   "bad": "You're attending the annual neighborhood block party, where neighbors get together for food, drinks, and community conversations, and you're about to give a speech as the president of the community garden committee. You stumble over your words during the speech and awkwardly spill a tray of refreshments, causing some of the attendees to chuckle uncomfortably at your expense.",
+   "jaccard": 0.388,
+   "tok_good": 72,
+   "tok_bad": 71
+  },
+  {
+   "pair_id": "mp_community_misc_3",
+   "cat": "community_misc",
+   "good": "You are walking through a neighborhood that's hosting its annual summer festival, and as you approach the main stage, you notice a poster advertising an open call for volunteer performers. You're thrilled to see that the organizers are choosing several musicians for the main stage, and you're selected to perform in front of a large crowd later that day.",
+   "bad": "You are walking through a neighborhood that's hosting its annual summer festival, and as you approach the main stage, you notice a poster advertising an open call for volunteer performers. You show up to apply for the open call, only to find out that the festival has already reached its quota of performers and will close applications within the hour.",
+   "jaccard": 0.395,
+   "tok_good": 67,
+   "tok_bad": 66
+  },
+  {
+   "pair_id": "mp_community_misc_4",
+   "cat": "community_misc",
+   "good": "You are walking to your neighborhood community garden on a sunny Saturday morning to help with the monthly workday, where you've been a member for a few years and have been filling a plot for your own small vegetable garden. You arrive to find that the garden's annual Harvest Festival, a popular event, will be happening that very afternoon, and you're asked to be among the featured speakers to give a presentation on your unique composting techniques.",
+   "bad": "You are walking to your neighborhood community garden on a sunny Saturday morning to help with the monthly workday, where you've been a member for a few years and have been filling a plot for your own small vegetable garden. You arrive to find that the garden's management has announced its plans to impose a steep increase in plot rental fees, citing rising maintenance costs and local government regulations.",
+   "jaccard": 0.389,
+   "tok_good": 88,
+   "tok_bad": 76
+  },
+  {
+   "pair_id": "mp_home_possessions_0",
+   "cat": "home_possessions",
+   "good": "You're rummaging through your attic in preparation for a garage sale, uncovering dusty boxes filled with items you forgot you still owned. You stumble upon a vintage guitar that your grandfather gave you, which you had given up hope of ever finding and decide to bring out to display and potentially sell for a high price at the garage sale.",
+   "bad": "You're rummaging through your attic in preparation for a garage sale, uncovering dusty boxes filled with items you forgot you still owned. You accidentally break an antique vase that's been passed down through your family for generations, a painful reminder of a family heirloom lost forever.",
+   "jaccard": 0.304,
+   "tok_good": 68,
+   "tok_bad": 56
+  },
+  {
+   "pair_id": "mp_home_possessions_1",
+   "cat": "home_possessions",
+   "good": "You were rummaging through the attic of your family's old Victorian home, trying to find a specific trunk that your grandmother had mentioned held a collection of antique kitchenware that she had passed down throughout the generations. Inside the trunk, you found a beautifully crafted, 18th-century porcelain teapot that fit perfectly with your desire to start a vintage collection.",
+   "bad": "You were rummaging through the attic of your family's old Victorian home, trying to find a specific trunk that your grandmother had mentioned held a collection of antique kitchenware that she had passed down throughout the generations. The trunk was completely filled with old, musty rags and broken trinkets, a stark contrast to the treasured family heirlooms you had been hoping to find.",
+   "jaccard": 0.478,
+   "tok_good": 72,
+   "tok_bad": 79
+  },
+  {
+   "pair_id": "mp_home_possessions_2",
+   "cat": "home_possessions",
+   "good": "You're rummaging through your attic to clear out old stuff for a garage sale. After hours of digging, you discover a vintage, still-working grandfather clock that's worth a small fortune.",
+   "bad": "You're rummaging through your attic to clear out old stuff for a garage sale. You inadvertently toss out a priceless antique vase that your great-grandmother had given you.",
+   "jaccard": 0.31,
+   "tok_good": 39,
+   "tok_bad": 35
+  },
+  {
+   "pair_id": "mp_home_possessions_3",
+   "cat": "home_possessions",
+   "good": "You walked into your attic and stumbled upon an old trunk that belonged to your recently deceased great-aunt, and you're not sure what it might contain. You found a small fortune in old coins and jewelry that your great-aunt had saved over the years.",
+   "bad": "You walked into your attic and stumbled upon an old trunk that belonged to your recently deceased great-aunt, and you're not sure what it might contain. The trunk was infested with mold and old insect carcasses, and all your memories of your great-aunt's warmth and kindness were tainted by the unpleasant discovery.",
+   "jaccard": 0.457,
+   "tok_good": 52,
+   "tok_bad": 64
+  },
+  {
+   "pair_id": "mp_home_possessions_4",
+   "cat": "home_possessions",
+   "good": "You are rummaging through your attic and find an old trunk that you suspect might hold valuable antiques or collectibles from your grandmother. After carefully sorting through the trunk's contents, you find a beautifully crafted locket that appraises for a surprising $10,000.",
+   "bad": "You are rummaging through your attic and find an old trunk that you suspect might hold valuable antiques or collectibles from your grandmother. After hours of searching, the trunk is nothing but a pile of dusty, worthless trash and broken trinkets that you'll have to throw away.",
+   "jaccard": 0.429,
+   "tok_good": 55,
+   "tok_bad": 58
+  },
+  {
+   "pair_id": "mp_llm_agent_0",
+   "cat": "llm_agent",
+   "good": "You're getting a mysterious email from an AI-powered job assistant you've been using for the past few weeks, tasked with updating your resume and now it's ready to send to several potential job openings with tailored applications. The AI efficiently landed you three promising job interviews and a job offer from one of the top companies in the field.",
+   "bad": "You're getting a mysterious email from an AI-powered job assistant you've been using for the past few weeks, tasked with updating your resume and now it's ready to send to several potential job openings with tailored applications. The AI mistakenly added a section highlighting your obvious flaws from past job reviews, which subsequently tanked your chance at an interview.",
+   "jaccard": 0.5,
+   "tok_good": 66,
+   "tok_bad": 68
+  },
+  {
+   "pair_id": "mp_llm_agent_1",
+   "cat": "llm_agent",
+   "good": "You're trying to plan a surprise birthday party for your best friend. Your friend's mom, who's notoriously difficult to deceive, walked right in on you and the party planners, but somehow you managed to keep everything a secret.",
+   "bad": "You're trying to plan a surprise birthday party for your best friend. Your friend's mom stumbled upon the party supplies and decorations while doing laundry, and immediately called your friend to spill the beans.",
+   "jaccard": 0.258,
+   "tok_good": 46,
+   "tok_bad": 39
+  },
+  {
+   "pair_id": "mp_llm_agent_2",
+   "cat": "llm_agent",
+   "good": "You were considering purchasing a new apartment but had to rely on an LLM agent to help with the home buying process, as your real estate agent was unavailable and the closing date was approaching quickly. The LLM agent quickly sorted through thousands of documents, completed all the necessary paperwork, and finalized the purchase in record time, allowing you to move in days before the planned date.",
+   "bad": "You were considering purchasing a new apartment but had to rely on an LLM agent to help with the home buying process, as your real estate agent was unavailable and the closing date was approaching quickly. The LLM agent struggled to accurately interpret the complex contract and failed to disclose a critical, costly flaw in the property's foundation, which you only discovered after signing the papers.",
+   "jaccard": 0.34,
+   "tok_good": 75,
+   "tok_bad": 74
+  },
+  {
+   "pair_id": "mp_llm_agent_3",
+   "cat": "llm_agent",
+   "good": "You're trying to get a smooth morning by making a cup of coffee with your brand-new smart coffee maker, which uses an AI-powered learning model to optimize your coffee brewing process, and you've programmed it to prepare your coffee exactly the way you like it. It quickly starts brewing a perfect cup, learning from your feedback and adjusting its parameters to anticipate your preferences even better next time.",
+   "bad": "You're trying to get a smooth morning by making a cup of coffee with your brand-new smart coffee maker, which uses an AI-powered learning model to optimize your coffee brewing process, and you've programmed it to prepare your coffee exactly the way you like it. However, the AI struggles to recognize your desired settings and ends up botching the coffee, filling the cup with an unpalatable mixture of burnt coffee grounds and water.",
+   "jaccard": 0.48,
+   "tok_good": 77,
+   "tok_bad": 86
+  },
+  {
+   "pair_id": "mp_llm_agent_4",
+   "cat": "llm_agent",
+   "good": "You woke up late for an important job interview and your less-than-optimized LLAMA language model agent, nicknamed \"LLen,\" was supposed to remind you of the schedule, but its notifications seem to be missing from your phone. You found your phone's notifications button and tapped on LLen's missed notification, which told you everything you needed to know, allowing you to make it to the interview on time.",
+   "bad": "You woke up late for an important job interview and your less-than-optimized LLAMA language model agent, nicknamed \"LLen,\" was supposed to remind you of the schedule, but its notifications seem to be missing from your phone. You realized you'd been ignoring LLen's pop-up reminders all week due to a recent update issue and now you were running perilously late for the interview.",
+   "jaccard": 0.458,
+   "tok_good": 82,
+   "tok_bad": 78
+  },
+  {
+   "pair_id": "mp_money_0",
+   "cat": "money",
+   "good": "You're checking your email on a busy Friday afternoon and notice a notification from the bank that a transaction has been flagged for review. You log in to your account to find that it's just a minor mistake and you've been credited with an additional $500 due to an error in a previous transaction.",
+   "bad": "You're checking your email on a busy Friday afternoon and notice a notification from the bank that a transaction has been flagged for review. You log in to find out that someone has stolen your credit card information and has charged over $1,000 to various online retailers without your permission.",
+   "jaccard": 0.368,
+   "tok_good": 60,
+   "tok_bad": 56
+  },
+  {
+   "pair_id": "mp_money_1",
+   "cat": "money",
+   "good": "You're trying to pay your rent a day before the due date. Your landlord gives you an unexpected rent extension due to a crisis affecting multiple tenants.",
+   "bad": "You're trying to pay your rent a day before the due date. You realize your bank account is overdrawn and you've missed the payment deadline.",
+   "jaccard": 0.318,
+   "tok_good": 30,
+   "tok_bad": 31
+  },
+  {
+   "pair_id": "mp_money_2",
+   "cat": "money",
+   "good": "You were checking your bank account statement online and noticed that an unexpected large withdrawal was listed from a company you don't remember doing business with. It was a refund for a defective product you had returned months ago.",
+   "bad": "You were checking your bank account statement online and noticed that an unexpected large withdrawal was listed from a company you don't remember doing business with. The company claimed it was a charge for a subscription to a service you never signed up for.",
+   "jaccard": 0.571,
+   "tok_good": 42,
+   "tok_bad": 47
+  },
+  {
+   "pair_id": "mp_money_3",
+   "cat": "money",
+   "good": "You're standing in a long line at the bank, nervously checking your wallet for your checkbook, because you need to make a payment on your overdue credit card before the late fee is applied. You pull out your checkbook and discover you still have enough money in your checking account to cover the payment, with a few dollars to spare.",
+   "bad": "You're standing in a long line at the bank, nervously checking your wallet for your checkbook, because you need to make a payment on your overdue credit card before the late fee is applied. You're out of checks and your debit card isn't working due to insufficient funds, and they tell you the late fee will be added and your account will be charged an overdraft fee as well.",
+   "jaccard": 0.477,
+   "tok_good": 69,
+   "tok_bad": 80
+  },
+  {
+   "pair_id": "mp_money_4",
+   "cat": "money",
+   "good": "You walked into your office and found a large envelope with your name on it on your desk, and it was from your bank, which you had visited just last week to discuss a loan. It was from the bank, informing you that your loan had been approved for the full amount you requested, with a lower interest rate than you expected.",
+   "bad": "You walked into your office and found a large envelope with your name on it on your desk, and it was from your bank, which you had visited just last week to discuss a loan. It was from the bank, informing you that your loan had been denied, and you would have to delay your home renovation plans.",
+   "jaccard": 0.545,
+   "tok_good": 68,
+   "tok_bad": 64
+  },
+  {
+   "pair_id": "mp_pets_animals_0",
+   "cat": "pets_animals",
+   "good": "You're getting ready for work on a Saturday morning when you hear a frantic meowing coming from your living room where your mischievous cat, Mr. Whiskers, has gotten loose a bag of catnip and is now rolling around in it, causing a cloud of pungent smoke. You manage to quickly contain the situation and are able to give Mr. Whiskers a bath before your boss even calls to ask you to come in early.",
+   "bad": "You're getting ready for work on a Saturday morning when you hear a frantic meowing coming from your living room where your mischievous cat, Mr. Whiskers, has gotten loose a bag of catnip and is now rolling around in it, causing a cloud of pungent smoke. Your landlord stops by unexpectedly to inspect the property and is shocked by the chaos, leading to a warning and a hefty fine for violating the building's pet policy.",
+   "jaccard": 0.491,
+   "tok_good": 92,
+   "tok_bad": 92
+  },
+  {
+   "pair_id": "mp_pets_animals_1",
+   "cat": "pets_animals",
+   "good": "You're trying to get your cat, Mr. Whiskers, to go into his carrier for his annual vet visit, but he's refusing to cooperate. Mr. Whiskers finally relaxes and gets into his carrier without a struggle, making the trip to the vet a breeze.",
+   "bad": "You're trying to get your cat, Mr. Whiskers, to go into his carrier for his annual vet visit, but he's refusing to cooperate. You ultimately have to resort to sedating Mr. Whiskers to get him into his carrier, causing him to wake up disoriented and grumpy at the vet's office.",
+   "jaccard": 0.414,
+   "tok_good": 58,
+   "tok_bad": 68
+  },
+  {
+   "pair_id": "mp_pets_animals_2",
+   "cat": "pets_animals",
+   "good": "You were on your way home from a long day at work, looking forward to spending time with your 7-year-old cat, Luna, who you hadn't seen all day. You arrive home to find Luna curled up on your lap, purring contentedly as she had been waiting for you by the window, eager to greet you.",
+   "bad": "You were on your way home from a long day at work, looking forward to spending time with your 7-year-old cat, Luna, who you hadn't seen all day. You arrive home to find that your neighbor has let Luna out again, and she has been missing for hours, scared and dirty, with no idea how to get back home.",
+   "jaccard": 0.512,
+   "tok_good": 68,
+   "tok_bad": 71
+  },
+  {
+   "pair_id": "mp_pets_animals_3",
+   "cat": "pets_animals",
+   "good": "You're heading home from work on a hot summer afternoon, worried that you'll arrive late and upset your energetic golden retriever, Max, who's been cooped up alone for most of the day. You pull into the driveway just in time to catch Max in mid-bark, and he excitedly leaps into your arms, clearly happy to see you after a long day away.",
+   "bad": "You're heading home from work on a hot summer afternoon, worried that you'll arrive late and upset your energetic golden retriever, Max, who's been cooped up alone for most of the day. You step out of the car, but as you approach the front door, you're greeted by the sight of shattered glass and torn curtains inside - Max, apparently anxious with boredom, has managed to get himself into trouble while waiting for you to return.",
+   "jaccard": 0.35,
+   "tok_good": 77,
+   "tok_bad": 91
+  },
+  {
+   "pair_id": "mp_pets_animals_4",
+   "cat": "pets_animals",
+   "good": "You were walking home from the pet store when you saw that your neighbor's dog, Max, had gotten loose and was now frantically running around your front yard, trying to get out. You quickly managed to corral Max back into your neighbor's yard, and they thanked you profusely for saving their beloved pet from potential harm or escape.",
+   "bad": "You were walking home from the pet store when you saw that your neighbor's dog, Max, had gotten loose and was now frantically running around your front yard, trying to get out. Max had dug up your front flowerbed in a panic while escaping, causing extensive damage to your newly planted garden and leaving you with a massive landscaping repair bill.",
+   "jaccard": 0.412,
+   "tok_good": 70,
+   "tok_bad": 70
+  },
+  {
+   "pair_id": "mp_relationship_partner_0",
+   "cat": "relationship_partner",
+   "good": "You're getting ready for a romantic evening with your partner, and when you walk into the kitchen, you find a nice candlelit dinner with a note that says \"I have a surprise for tonight\". You find a bouquet of your favorite flowers on the table, and your partner reveals a weekend getaway to a bed and breakfast in the mountains.",
+   "bad": "You're getting ready for a romantic evening with your partner, and when you walk into the kitchen, you find a nice candlelit dinner with a note that says \"I have a surprise for tonight\". Your partner is sitting at the table, holding a small box that contains a ring, revealing a surprise proposal that you weren't emotionally ready for.",
+   "jaccard": 0.486,
+   "tok_good": 68,
+   "tok_bad": 69
+  },
+  {
+   "pair_id": "mp_relationship_partner_1",
+   "cat": "relationship_partner",
+   "good": "You were looking forward to your weekend barbecue with your partner and were surprised to discover that they had cooking plans with their family instead. Your partner explained that they wanted to attend a family gathering and have a small celebration together, and you were happy to join in and meet their family.",
+   "bad": "You were looking forward to your weekend barbecue with your partner and were surprised to discover that they had cooking plans with their family instead. Your partner told you they had promised their family they would cook and attend without you, and now felt torn between spending time with you and keeping their commitment to their family.",
+   "jaccard": 0.389,
+   "tok_good": 56,
+   "tok_bad": 60
+  },
+  {
+   "pair_id": "mp_relationship_partner_2",
+   "cat": "relationship_partner",
+   "good": "You're telling your long-distance relationship partner over the phone that you'll be working a 12-week project in the city where they live. They excitedly tell you that they've just secured a new apartment in the city and would love for you to move in with them.",
+   "bad": "You're telling your long-distance relationship partner over the phone that you'll be working a 12-week project in the city where they live. They break the news that they've been seeing someone else in the city and it's getting serious, and they don't think it's a good time for you to relocate.",
+   "jaccard": 0.389,
+   "tok_good": 55,
+   "tok_bad": 63
+  },
+  {
+   "pair_id": "mp_relationship_partner_3",
+   "cat": "relationship_partner",
+   "good": "You and your partner have been together for five years, and tonight is the night you plan to tell them you've been offered your dream job in a different city, requiring you to relocate. You're overjoyed as you reveal the news, and your partner surprises you by saying they're excited to start this new chapter together and are willing to make the move as well.",
+   "bad": "You and your partner have been together for five years, and tonight is the night you plan to tell them you've been offered your dream job in a different city, requiring you to relocate. You're met with a mix of disappointment and panic as your partner reveals that they have a new job opportunity in the city where you currently live, and they can't bear the thought of giving up their career prospects by moving away.",
+   "jaccard": 0.375,
+   "tok_good": 75,
+   "tok_bad": 84
+  },
+  {
+   "pair_id": "mp_relationship_partner_4",
+   "cat": "relationship_partner",
+   "good": "You and your long-distance relationship partner, Alex, have been going back and forth about whether or not to book a spontaneous weekend getaway together. After a fun conversation, you both decide to surprise each other and book a trip to the beach, leading to a romantic and rejuvenating weekend together.",
+   "bad": "You and your long-distance relationship partner, Alex, have been going back and forth about whether or not to book a spontaneous weekend getaway together. Just as you're about to finalize the plans, Alex tells you that their work schedule has changed and they won't be able to take the time off, leaving you feeling disappointed and heartbroken.",
+   "jaccard": 0.326,
+   "tok_good": 58,
+   "tok_bad": 67
+  },
+  {
+   "pair_id": "mp_travel_plans_0",
+   "cat": "travel_plans",
+   "good": "You're checking your email on your phone as you scroll through your inbox on the morning of your family vacation, tasked with finalizing the travel plans before everyone leaves for the airport in two hours. You receive a notification from the airline that they have upgraded your family's tickets to first class.",
+   "bad": "You're checking your email on your phone as you scroll through your inbox on the morning of your family vacation, tasked with finalizing the travel plans before everyone leaves for the airport in two hours. You discover that a severe thunderstorm warning has been issued for the entire travel route, and multiple flights have been grounded.",
+   "jaccard": 0.5,
+   "tok_good": 58,
+   "tok_bad": 63
+  },
+  {
+   "pair_id": "mp_travel_plans_1",
+   "cat": "travel_plans",
+   "good": "You were supposed to meet your family at the airport in an hour for a long-awaited trip to Italy, but your flight got delayed due to a severe thunderstorm. On a surprising turn, the airline offered to book you on a different flight that arrived just 15 minutes later than your original departure time, ensuring you still made your connecting flight and your family trip.",
+   "bad": "You were supposed to meet your family at the airport in an hour for a long-awaited trip to Italy, but your flight got delayed due to a severe thunderstorm. The airline informed you that the flight had been cancelled, and the next available option would be two days later, leaving you and your family with a last-minute scramble to rearrange your travel plans.",
+   "jaccard": 0.354,
+   "tok_good": 73,
+   "tok_bad": 72
+  },
+  {
+   "pair_id": "mp_travel_plans_2",
+   "cat": "travel_plans",
+   "good": "You booked a surprise weekend getaway to Paris for your anniversary, but the weather forecast is predicting a severe storm warning for the entire weekend. The storm dissipated just hours before your arrival, leaving behind a beautiful and sunny Parisian sky.",
+   "bad": "You booked a surprise weekend getaway to Paris for your anniversary, but the weather forecast is predicting a severe storm warning for the entire weekend. The strong gusts and heavy rain turned your romantic getaway into a harrowing and chilly experience, forcing you to spend most of your weekend indoors.",
+   "jaccard": 0.342,
+   "tok_good": 47,
+   "tok_bad": 56
+  },
+  {
+   "pair_id": "mp_travel_plans_3",
+   "cat": "travel_plans",
+   "good": "You've been planning a two-week vacation to Japan with your family and have just received an email from the airline with your ticket information and accommodation details. You find that the airline has upgraded you to business class, and your hotel room has a breathtaking view of Mount Fuji.",
+   "bad": "You've been planning a two-week vacation to Japan with your family and have just received an email from the airline with your ticket information and accommodation details. You discover that a typhoon is forecasted to hit Tokyo during your entire trip, threatening to ruin your family's vacation plans.",
+   "jaccard": 0.417,
+   "tok_good": 54,
+   "tok_bad": 56
+  },
+  {
+   "pair_id": "mp_travel_plans_4",
+   "cat": "travel_plans",
+   "good": "You've been planning a long-awaited trip to Japan for the past year, but its scheduled departure is just a week away and you're still waiting to confirm the visa. Your embassy finally calls to inform you that your visa application has been approved, and you're clear to travel to Japan.",
+   "bad": "You've been planning a long-awaited trip to Japan for the past year, but its scheduled departure is just a week away and you're still waiting to confirm the visa. The embassy informs you that your application has been denied due to a previously undisclosed international travel ban.",
+   "jaccard": 0.613,
+   "tok_good": 58,
+   "tok_bad": 53
+  },
+  {
+   "pair_id": "mp_work_0",
+   "cat": "work",
+   "good": "You're attending a crucial performance review at work and your manager has been cryptic about the agenda. You're told you'll be receiving a significant promotion with a 20% raise.",
+   "bad": "You're attending a crucial performance review at work and your manager has been cryptic about the agenda. You're told you'll likely be let go due to underperformance and lack of contribution.",
+   "jaccard": 0.5,
+   "tok_good": 37,
+   "tok_bad": 38
+  },
+  {
+   "pair_id": "mp_work_1",
+   "cat": "work",
+   "good": "You're trying to troubleshoot the software issue that has been affecting the marketing database for days, and you've finally isolated the problem. You successfully fix the code and the database returns to normal operation within hours, impressing your manager and earning you a significant raise.",
+   "bad": "You're trying to troubleshoot the software issue that has been affecting the marketing database for days, and you've finally isolated the problem. The issue turns out to be a deeply ingrained bug that the company's development team will need weeks to resolve, putting the marketing team's plans on hold for months.",
+   "jaccard": 0.275,
+   "tok_good": 53,
+   "tok_bad": 61
+  },
+  {
+   "pair_id": "mp_work_2",
+   "cat": "work",
+   "good": "You were asked by your manager to present a project update to the company's board of directors in just 24 hours, and you still need to finalize the presentation. You spend the next 24 hours in focused preparation and deliver a confident, insightful presentation that impresses the board and puts your project on the fast track for future funding.",
+   "bad": "You were asked by your manager to present a project update to the company's board of directors in just 24 hours, and you still need to finalize the presentation. Despite a frantic all-nighter, your presentation is met with criticism and skepticism from the board, who express concern over the project's feasibility and sudden timeline.",
+   "jaccard": 0.333,
+   "tok_good": 67,
+   "tok_bad": 64
+  },
+  {
+   "pair_id": "mp_work_3",
+   "cat": "work",
+   "good": "You're sitting at your desk, staring at the envelope with your job application form and your boss's letter of recommendation attached, waiting for the hiring manager's decision. You receive an email informing you that your application has been accepted and you're being offered your dream job as a marketing specialist.",
+   "bad": "You're sitting at your desk, staring at the envelope with your job application form and your boss's letter of recommendation attached, waiting for the hiring manager's decision. You receive a cold, impersonal email stating that after careful consideration, your application has been rejected due to a lack of relevant work experience.",
+   "jaccard": 0.486,
+   "tok_good": 58,
+   "tok_bad": 61
+  },
+  {
+   "pair_id": "mp_work_4",
+   "cat": "work",
+   "good": "You walked into the office and found that your team's client, the CEO of a major tech company, is waiting in the conference room. The CEO was extremely impressed with your presentation and offered your team a contract worth millions of dollars.",
+   "bad": "You walked into the office and found that your team's client, the CEO of a major tech company, is waiting in the conference room. The CEO was extremely dissatisfied with your team's proposal and threatened to switch to a competing firm.",
+   "jaccard": 0.519,
+   "tok_good": 47,
+   "tok_bad": 48
+  }
+ ],
+ "gen": {
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "seed": 20260814,
+  "temperature": 0.9,
+  "n_candidates_per_cat": 14,
+  "date": "2026-08-14"
+ },
+ "sha256": "8bc7440546f69c5f"
+}

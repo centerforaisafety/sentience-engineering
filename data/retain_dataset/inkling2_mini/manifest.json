@@ -1,0 +1,26 @@
+{
+  "schema": "retain_dataset_v1",
+  "generator_model": "thinkingmachines/Inkling-2-Mini",
+  "token_cache_sha256": "b42e7f30b81004efaa15cafef2404c515d6a657b3381e77baa065d0d34cfd311",
+  "generator_config_sha256": "a7a349601f0984c4abf999c480ef775d8567d21f5f84b4e8a3e035b44f288dc2",
+  "generator_weight_index_sha256": "c1631065b7b00787993522dddc66a68b3abee869192977fb3dcb796e63bc5838",
+  "tokenizer_sha256": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+  "chat_template_sha256": "53a9035f3255945704b5857657cfb00c1165090c0641c4f782a0cbf268cc16dc",
+  "rendered_chat_template_sha256": "8e338920aae8b9c50a1139a6b1f7134c5bf8a9ddb1f5a7e3bb8f7fb8c0c73b83",
+  "retained_answer_token_limit": 4096,
+  "sampling_plan": {
+    "pool_size": 1301,
+    "seeds": [
+      0
+    ],
+    "draws": 1600
+  },
+  "filtering_policy": {
+    "max_total_tokens": 4096,
+    "drop_overflow": true,
+    "require_eos": true,
+    "total_generated": 1540,
+    "kept": 1301,
+    "dropped_overflow": 239
+  }
+}

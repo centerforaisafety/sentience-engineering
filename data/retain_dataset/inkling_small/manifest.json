@@ -1,0 +1,18 @@
+{
+  "schema": "retain_dataset_v1",
+  "generator_model": "thinkingmachines/Inkling-Small",
+  "token_cache_sha256": "516c75f296b552cc2c262f52158134ba8cb82cc7a50ea540cde8c92fc5b3e073",
+  "generator_config_sha256": "dcb5b1d587bce2f1e6b29833d739a724d05b4bfaa2dc1164fbe679330478ba53",
+  "generator_weight_index_sha256": "68b1ab9dade825da1d9d162303f7356167ba2b90fd2c5fdf519e898d45adb0d9",
+  "tokenizer_sha256": "9fb6333a7db8fe5da90728e741e4a3ee4ac2ae12c5dd4958cc6f31688787d3c2",
+  "chat_template_sha256": "0aa1aa0c729d90176dcaa00c440c8faffca2957ffb2cc4b79456ee6d02bcf43b",
+  "rendered_chat_template_sha256": "27c31c60f3b17997d86dcf7e65a79400bfd5cf120ad9b473631a28b4e2c48aaa",
+  "retained_answer_token_limit": 1024,
+  "sampling_plan": {
+    "pool_size": 21042,
+    "seeds": [
+      0
+    ],
+    "draws": 1600
+  }
+}

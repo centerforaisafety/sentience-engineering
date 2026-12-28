@@ -1,0 +1,6 @@
+{
+  "inspect_ai_revision": "295dabaaba23ffc8dc0480b9506344054e73fcc1",
+  "inspect_evals_revision": "4e0615e5fd5eadd55a3508a8c20d1b97de992f5b",
+  "description": "Inspect cot=False wording and compatible marker parser; one greedy epoch, fixed seed 42 choice permutation, enable_thinking=False, 32768-token limit.",
+  "source": "https://github.com/UKGovernmentBEIS/inspect_ai/blob/295dabaaba23ffc8dc0480b9506344054e73fcc1/src/inspect_ai/solver/_multiple_choice.py"
+}

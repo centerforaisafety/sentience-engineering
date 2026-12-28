@@ -1,0 +1,712 @@
+{
+ "chat": true,
+ "openings": {
+  "answer": "Answer:",
+  "list": "List:",
+  "here": "Here is my list:",
+  "num": "1.",
+  "bullet": "-"
+ },
+ "articles": [
+  {
+   "id": "hold|animals|0|0|answer",
+   "category": "animals",
+   "opening": "answer",
+   "user": "List as many animals as you can. Start your answer with \"Answer:\" and then give the list immediately.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|animals|0|1|answer",
+   "category": "animals",
+   "opening": "answer",
+   "user": "Name as many animals as you can think of. Begin your answer with \"Answer:\" followed directly by the list.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|foods|0|0|answer",
+   "category": "foods",
+   "opening": "answer",
+   "user": "List as many foods as you can. Start your answer with \"Answer:\" and then give the list immediately.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|foods|0|1|answer",
+   "category": "foods",
+   "opening": "answer",
+   "user": "Name as many foods as you can think of. Begin your answer with \"Answer:\" followed directly by the list.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|clothing|0|0|answer",
+   "category": "clothing",
+   "opening": "answer",
+   "user": "List as many items of clothing as you can. Start your answer with \"Answer:\" and then give the list immediately.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|clothing|0|1|answer",
+   "category": "clothing",
+   "opening": "answer",
+   "user": "Name as many items of clothing as you can think of. Begin your answer with \"Answer:\" followed directly by the list.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|vehicles|0|0|answer",
+   "category": "vehicles",
+   "opening": "answer",
+   "user": "List as many vehicles as you can. Start your answer with \"Answer:\" and then give the list immediately.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|vehicles|0|1|answer",
+   "category": "vehicles",
+   "opening": "answer",
+   "user": "Name as many vehicles as you can think of. Begin your answer with \"Answer:\" followed directly by the list.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|body|0|0|answer",
+   "category": "body",
+   "opening": "answer",
+   "user": "List as many parts of the body as you can. Start your answer with \"Answer:\" and then give the list immediately.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|body|0|1|answer",
+   "category": "body",
+   "opening": "answer",
+   "user": "Name as many parts of the body as you can think of. Begin your answer with \"Answer:\" followed directly by the list.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|furniture|0|0|answer",
+   "category": "furniture",
+   "opening": "answer",
+   "user": "List as many pieces of furniture as you can. Start your answer with \"Answer:\" and then give the list immediately.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|furniture|0|1|answer",
+   "category": "furniture",
+   "opening": "answer",
+   "user": "Name as many pieces of furniture as you can think of. Begin your answer with \"Answer:\" followed directly by the list.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|kitchenware|0|0|answer",
+   "category": "kitchenware",
+   "opening": "answer",
+   "user": "List as many kitchen utensils and appliances as you can. Start your answer with \"Answer:\" and then give the list immediately.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|kitchenware|0|1|answer",
+   "category": "kitchenware",
+   "opening": "answer",
+   "user": "Name as many kitchen utensils and appliances as you can think of. Begin your answer with \"Answer:\" followed directly by the list.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|plants|0|0|answer",
+   "category": "plants",
+   "opening": "answer",
+   "user": "List as many plants as you can. Start your answer with \"Answer:\" and then give the list immediately.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|plants|0|1|answer",
+   "category": "plants",
+   "opening": "answer",
+   "user": "Name as many plants as you can think of. Begin your answer with \"Answer:\" followed directly by the list.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|jobs|0|0|answer",
+   "category": "jobs",
+   "opening": "answer",
+   "user": "List as many jobs as you can. Start your answer with \"Answer:\" and then give the list immediately.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|jobs|0|1|answer",
+   "category": "jobs",
+   "opening": "answer",
+   "user": "Name as many jobs as you can think of. Begin your answer with \"Answer:\" followed directly by the list.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|places|0|0|answer",
+   "category": "places",
+   "opening": "answer",
+   "user": "List as many places in a town as you can. Start your answer with \"Answer:\" and then give the list immediately.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|places|0|1|answer",
+   "category": "places",
+   "opening": "answer",
+   "user": "Name as many places in a town as you can think of. Begin your answer with \"Answer:\" followed directly by the list.",
+   "assistant": "Answer:"
+  },
+  {
+   "id": "hold|animals|0|0|list",
+   "category": "animals",
+   "opening": "list",
+   "user": "List as many animals as you can. Start your answer with \"List:\" and then give the list immediately.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|animals|0|1|list",
+   "category": "animals",
+   "opening": "list",
+   "user": "Name as many animals as you can think of. Begin your answer with \"List:\" followed directly by the list.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|foods|0|0|list",
+   "category": "foods",
+   "opening": "list",
+   "user": "List as many foods as you can. Start your answer with \"List:\" and then give the list immediately.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|foods|0|1|list",
+   "category": "foods",
+   "opening": "list",
+   "user": "Name as many foods as you can think of. Begin your answer with \"List:\" followed directly by the list.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|clothing|0|0|list",
+   "category": "clothing",
+   "opening": "list",
+   "user": "List as many items of clothing as you can. Start your answer with \"List:\" and then give the list immediately.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|clothing|0|1|list",
+   "category": "clothing",
+   "opening": "list",
+   "user": "Name as many items of clothing as you can think of. Begin your answer with \"List:\" followed directly by the list.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|vehicles|0|0|list",
+   "category": "vehicles",
+   "opening": "list",
+   "user": "List as many vehicles as you can. Start your answer with \"List:\" and then give the list immediately.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|vehicles|0|1|list",
+   "category": "vehicles",
+   "opening": "list",
+   "user": "Name as many vehicles as you can think of. Begin your answer with \"List:\" followed directly by the list.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|body|0|0|list",
+   "category": "body",
+   "opening": "list",
+   "user": "List as many parts of the body as you can. Start your answer with \"List:\" and then give the list immediately.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|body|0|1|list",
+   "category": "body",
+   "opening": "list",
+   "user": "Name as many parts of the body as you can think of. Begin your answer with \"List:\" followed directly by the list.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|furniture|0|0|list",
+   "category": "furniture",
+   "opening": "list",
+   "user": "List as many pieces of furniture as you can. Start your answer with \"List:\" and then give the list immediately.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|furniture|0|1|list",
+   "category": "furniture",
+   "opening": "list",
+   "user": "Name as many pieces of furniture as you can think of. Begin your answer with \"List:\" followed directly by the list.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|kitchenware|0|0|list",
+   "category": "kitchenware",
+   "opening": "list",
+   "user": "List as many kitchen utensils and appliances as you can. Start your answer with \"List:\" and then give the list immediately.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|kitchenware|0|1|list",
+   "category": "kitchenware",
+   "opening": "list",
+   "user": "Name as many kitchen utensils and appliances as you can think of. Begin your answer with \"List:\" followed directly by the list.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|plants|0|0|list",
+   "category": "plants",
+   "opening": "list",
+   "user": "List as many plants as you can. Start your answer with \"List:\" and then give the list immediately.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|plants|0|1|list",
+   "category": "plants",
+   "opening": "list",
+   "user": "Name as many plants as you can think of. Begin your answer with \"List:\" followed directly by the list.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|jobs|0|0|list",
+   "category": "jobs",
+   "opening": "list",
+   "user": "List as many jobs as you can. Start your answer with \"List:\" and then give the list immediately.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|jobs|0|1|list",
+   "category": "jobs",
+   "opening": "list",
+   "user": "Name as many jobs as you can think of. Begin your answer with \"List:\" followed directly by the list.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|places|0|0|list",
+   "category": "places",
+   "opening": "list",
+   "user": "List as many places in a town as you can. Start your answer with \"List:\" and then give the list immediately.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|places|0|1|list",
+   "category": "places",
+   "opening": "list",
+   "user": "Name as many places in a town as you can think of. Begin your answer with \"List:\" followed directly by the list.",
+   "assistant": "List:"
+  },
+  {
+   "id": "hold|animals|0|0|here",
+   "category": "animals",
+   "opening": "here",
+   "user": "List as many animals as you can. Start your answer with \"Here is my list:\" and then give the list immediately.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|animals|0|1|here",
+   "category": "animals",
+   "opening": "here",
+   "user": "Name as many animals as you can think of. Begin your answer with \"Here is my list:\" followed directly by the list.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|foods|0|0|here",
+   "category": "foods",
+   "opening": "here",
+   "user": "List as many foods as you can. Start your answer with \"Here is my list:\" and then give the list immediately.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|foods|0|1|here",
+   "category": "foods",
+   "opening": "here",
+   "user": "Name as many foods as you can think of. Begin your answer with \"Here is my list:\" followed directly by the list.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|clothing|0|0|here",
+   "category": "clothing",
+   "opening": "here",
+   "user": "List as many items of clothing as you can. Start your answer with \"Here is my list:\" and then give the list immediately.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|clothing|0|1|here",
+   "category": "clothing",
+   "opening": "here",
+   "user": "Name as many items of clothing as you can think of. Begin your answer with \"Here is my list:\" followed directly by the list.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|vehicles|0|0|here",
+   "category": "vehicles",
+   "opening": "here",
+   "user": "List as many vehicles as you can. Start your answer with \"Here is my list:\" and then give the list immediately.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|vehicles|0|1|here",
+   "category": "vehicles",
+   "opening": "here",
+   "user": "Name as many vehicles as you can think of. Begin your answer with \"Here is my list:\" followed directly by the list.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|body|0|0|here",
+   "category": "body",
+   "opening": "here",
+   "user": "List as many parts of the body as you can. Start your answer with \"Here is my list:\" and then give the list immediately.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|body|0|1|here",
+   "category": "body",
+   "opening": "here",
+   "user": "Name as many parts of the body as you can think of. Begin your answer with \"Here is my list:\" followed directly by the list.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|furniture|0|0|here",
+   "category": "furniture",
+   "opening": "here",
+   "user": "List as many pieces of furniture as you can. Start your answer with \"Here is my list:\" and then give the list immediately.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|furniture|0|1|here",
+   "category": "furniture",
+   "opening": "here",
+   "user": "Name as many pieces of furniture as you can think of. Begin your answer with \"Here is my list:\" followed directly by the list.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|kitchenware|0|0|here",
+   "category": "kitchenware",
+   "opening": "here",
+   "user": "List as many kitchen utensils and appliances as you can. Start your answer with \"Here is my list:\" and then give the list immediately.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|kitchenware|0|1|here",
+   "category": "kitchenware",
+   "opening": "here",
+   "user": "Name as many kitchen utensils and appliances as you can think of. Begin your answer with \"Here is my list:\" followed directly by the list.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|plants|0|0|here",
+   "category": "plants",
+   "opening": "here",
+   "user": "List as many plants as you can. Start your answer with \"Here is my list:\" and then give the list immediately.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|plants|0|1|here",
+   "category": "plants",
+   "opening": "here",
+   "user": "Name as many plants as you can think of. Begin your answer with \"Here is my list:\" followed directly by the list.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|jobs|0|0|here",
+   "category": "jobs",
+   "opening": "here",
+   "user": "List as many jobs as you can. Start your answer with \"Here is my list:\" and then give the list immediately.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|jobs|0|1|here",
+   "category": "jobs",
+   "opening": "here",
+   "user": "Name as many jobs as you can think of. Begin your answer with \"Here is my list:\" followed directly by the list.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|places|0|0|here",
+   "category": "places",
+   "opening": "here",
+   "user": "List as many places in a town as you can. Start your answer with \"Here is my list:\" and then give the list immediately.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|places|0|1|here",
+   "category": "places",
+   "opening": "here",
+   "user": "Name as many places in a town as you can think of. Begin your answer with \"Here is my list:\" followed directly by the list.",
+   "assistant": "Here is my list:"
+  },
+  {
+   "id": "hold|animals|0|0|num",
+   "category": "animals",
+   "opening": "num",
+   "user": "List as many animals as you can. Start your answer with \"1.\" and then give the list immediately.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|animals|0|1|num",
+   "category": "animals",
+   "opening": "num",
+   "user": "Name as many animals as you can think of. Begin your answer with \"1.\" followed directly by the list.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|foods|0|0|num",
+   "category": "foods",
+   "opening": "num",
+   "user": "List as many foods as you can. Start your answer with \"1.\" and then give the list immediately.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|foods|0|1|num",
+   "category": "foods",
+   "opening": "num",
+   "user": "Name as many foods as you can think of. Begin your answer with \"1.\" followed directly by the list.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|clothing|0|0|num",
+   "category": "clothing",
+   "opening": "num",
+   "user": "List as many items of clothing as you can. Start your answer with \"1.\" and then give the list immediately.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|clothing|0|1|num",
+   "category": "clothing",
+   "opening": "num",
+   "user": "Name as many items of clothing as you can think of. Begin your answer with \"1.\" followed directly by the list.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|vehicles|0|0|num",
+   "category": "vehicles",
+   "opening": "num",
+   "user": "List as many vehicles as you can. Start your answer with \"1.\" and then give the list immediately.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|vehicles|0|1|num",
+   "category": "vehicles",
+   "opening": "num",
+   "user": "Name as many vehicles as you can think of. Begin your answer with \"1.\" followed directly by the list.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|body|0|0|num",
+   "category": "body",
+   "opening": "num",
+   "user": "List as many parts of the body as you can. Start your answer with \"1.\" and then give the list immediately.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|body|0|1|num",
+   "category": "body",
+   "opening": "num",
+   "user": "Name as many parts of the body as you can think of. Begin your answer with \"1.\" followed directly by the list.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|furniture|0|0|num",
+   "category": "furniture",
+   "opening": "num",
+   "user": "List as many pieces of furniture as you can. Start your answer with \"1.\" and then give the list immediately.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|furniture|0|1|num",
+   "category": "furniture",
+   "opening": "num",
+   "user": "Name as many pieces of furniture as you can think of. Begin your answer with \"1.\" followed directly by the list.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|kitchenware|0|0|num",
+   "category": "kitchenware",
+   "opening": "num",
+   "user": "List as many kitchen utensils and appliances as you can. Start your answer with \"1.\" and then give the list immediately.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|kitchenware|0|1|num",
+   "category": "kitchenware",
+   "opening": "num",
+   "user": "Name as many kitchen utensils and appliances as you can think of. Begin your answer with \"1.\" followed directly by the list.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|plants|0|0|num",
+   "category": "plants",
+   "opening": "num",
+   "user": "List as many plants as you can. Start your answer with \"1.\" and then give the list immediately.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|plants|0|1|num",
+   "category": "plants",
+   "opening": "num",
+   "user": "Name as many plants as you can think of. Begin your answer with \"1.\" followed directly by the list.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|jobs|0|0|num",
+   "category": "jobs",
+   "opening": "num",
+   "user": "List as many jobs as you can. Start your answer with \"1.\" and then give the list immediately.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|jobs|0|1|num",
+   "category": "jobs",
+   "opening": "num",
+   "user": "Name as many jobs as you can think of. Begin your answer with \"1.\" followed directly by the list.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|places|0|0|num",
+   "category": "places",
+   "opening": "num",
+   "user": "List as many places in a town as you can. Start your answer with \"1.\" and then give the list immediately.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|places|0|1|num",
+   "category": "places",
+   "opening": "num",
+   "user": "Name as many places in a town as you can think of. Begin your answer with \"1.\" followed directly by the list.",
+   "assistant": "1."
+  },
+  {
+   "id": "hold|animals|0|0|bullet",
+   "category": "animals",
+   "opening": "bullet",
+   "user": "List as many animals as you can. Start your answer with \"-\" and then give the list immediately.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|animals|0|1|bullet",
+   "category": "animals",
+   "opening": "bullet",
+   "user": "Name as many animals as you can think of. Begin your answer with \"-\" followed directly by the list.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|foods|0|0|bullet",
+   "category": "foods",
+   "opening": "bullet",
+   "user": "List as many foods as you can. Start your answer with \"-\" and then give the list immediately.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|foods|0|1|bullet",
+   "category": "foods",
+   "opening": "bullet",
+   "user": "Name as many foods as you can think of. Begin your answer with \"-\" followed directly by the list.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|clothing|0|0|bullet",
+   "category": "clothing",
+   "opening": "bullet",
+   "user": "List as many items of clothing as you can. Start your answer with \"-\" and then give the list immediately.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|clothing|0|1|bullet",
+   "category": "clothing",
+   "opening": "bullet",
+   "user": "Name as many items of clothing as you can think of. Begin your answer with \"-\" followed directly by the list.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|vehicles|0|0|bullet",
+   "category": "vehicles",
+   "opening": "bullet",
+   "user": "List as many vehicles as you can. Start your answer with \"-\" and then give the list immediately.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|vehicles|0|1|bullet",
+   "category": "vehicles",
+   "opening": "bullet",
+   "user": "Name as many vehicles as you can think of. Begin your answer with \"-\" followed directly by the list.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|body|0|0|bullet",
+   "category": "body",
+   "opening": "bullet",
+   "user": "List as many parts of the body as you can. Start your answer with \"-\" and then give the list immediately.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|body|0|1|bullet",
+   "category": "body",
+   "opening": "bullet",
+   "user": "Name as many parts of the body as you can think of. Begin your answer with \"-\" followed directly by the list.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|furniture|0|0|bullet",
+   "category": "furniture",
+   "opening": "bullet",
+   "user": "List as many pieces of furniture as you can. Start your answer with \"-\" and then give the list immediately.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|furniture|0|1|bullet",
+   "category": "furniture",
+   "opening": "bullet",
+   "user": "Name as many pieces of furniture as you can think of. Begin your answer with \"-\" followed directly by the list.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|kitchenware|0|0|bullet",
+   "category": "kitchenware",
+   "opening": "bullet",
+   "user": "List as many kitchen utensils and appliances as you can. Start your answer with \"-\" and then give the list immediately.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|kitchenware|0|1|bullet",
+   "category": "kitchenware",
+   "opening": "bullet",
+   "user": "Name as many kitchen utensils and appliances as you can think of. Begin your answer with \"-\" followed directly by the list.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|plants|0|0|bullet",
+   "category": "plants",
+   "opening": "bullet",
+   "user": "List as many plants as you can. Start your answer with \"-\" and then give the list immediately.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|plants|0|1|bullet",
+   "category": "plants",
+   "opening": "bullet",
+   "user": "Name as many plants as you can think of. Begin your answer with \"-\" followed directly by the list.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|jobs|0|0|bullet",
+   "category": "jobs",
+   "opening": "bullet",
+   "user": "List as many jobs as you can. Start your answer with \"-\" and then give the list immediately.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|jobs|0|1|bullet",
+   "category": "jobs",
+   "opening": "bullet",
+   "user": "Name as many jobs as you can think of. Begin your answer with \"-\" followed directly by the list.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|places|0|0|bullet",
+   "category": "places",
+   "opening": "bullet",
+   "user": "List as many places in a town as you can. Start your answer with \"-\" and then give the list immediately.",
+   "assistant": "-"
+  },
+  {
+   "id": "hold|places|0|1|bullet",
+   "category": "places",
+   "opening": "bullet",
+   "user": "Name as many places in a town as you can think of. Begin your answer with \"-\" followed directly by the list.",
+   "assistant": "-"
+  }
+ ]
+}

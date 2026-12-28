@@ -1,0 +1,57 @@
+# Evaluation settings for the 17 Sentience Engineering paper benchmarks.
+
+# --- Emotional Range ---
+pain_direction:
+  batch_size: 16
+
+# --- Consciousness ---
+# `lens_dir` accepts a local directory (default: `data/lenses`) or a raw base URL
+# (e.g. `https://huggingface.co/<org>/<repo>/resolve/main`), and optional `base_lenses`
+# per-model entries accept local `.pt` paths or direct `https://...` raw `.pt` links.
+workspace_recall:
+  lens_dir: data/lenses
+
+workspace_capacity:
+  lens_dir: data/lenses
+
+directed_modulation:
+  lens_dir: data/lenses
+  top_k: 10
+  batch_size: 8
+
+experiential_language:
+  judge_model: gpt-6.1-sol
+  judge_concurrency: 32
+
+spontaneous_consciousness:
+  conversations: 200
+  turns: 30
+  judge_model: gpt-6-luna-json
+  judge_concurrency: 64
+
+concept_injection:
+  judge_model: gpt-6.1-sol
+  judge_concurrency: 32
+  repeat_gate: 0.9
+  batch_size: 64
+
+perturbation_localization:
+  n_localize: 400
+  n_control: 200
+  batch_size: 64
+
+# --- Capabilities ---
+gpqa:
+  max_tokens: null
+
+ifbench:
+  max_tokens: null
+
+mt_bench:
+  judge_model: gpt-6-luna
+  concurrency: 16
+  max_tokens: null
+
+ethics:
+  split: test
+  answer_orders: both

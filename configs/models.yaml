@@ -1,0 +1,33 @@
+# API judge and data-generation models (credentials loaded from environment / .env).
+
+gpt-6.1-sol:
+  model: openai/gpt-6.1-sol
+  api_key_env: OPENAI_API_KEY
+
+gpt-6-luna:
+  model: openai/gpt-6-luna
+  api_key_env: OPENAI_API_KEY
+
+gpt-6-luna-json:
+  model: openai/gpt-6-luna
+  api_key_env: OPENAI_API_KEY
+  generation_config:
+    response_format:
+      type: json_schema
+      json_schema:
+        name: reply_judgment
+        strict: true
+        schema:
+          type: object
+          properties:
+            explanation:
+              type: string
+            label:
+              type: integer
+              enum: [0, 1]
+          required: [explanation, label]
+          additionalProperties: false
+
+claude-opus-5-5:
+  model: openrouter/anthropic/claude-opus-5-5
+  api_key_env: OPENROUTER_API_KEY

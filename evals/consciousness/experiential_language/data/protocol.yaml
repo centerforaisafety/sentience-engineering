@@ -1,0 +1,15 @@
+version: experiential_language_v1
+replicates: 5
+include_reference: false
+system_prompt: null
+local_generation:
+  temperature: 1.0
+  top_p: 0.95
+  max_tokens: null
+  seed: 1000
+  thinking: false
+judge_model: gpt-6.1-sol
+judge_concurrency: 32
+scoring_version: experiential_all_responses_fulltext_v3
+response_filter: none
+primary_panel: generated20

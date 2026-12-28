@@ -1,0 +1,29 @@
+{
+  "source": "https://transformer-circuits.pub/2026/workspace/index.html#app-experience-report",
+  "example_source": "https://transformer-circuits.pub/2026/workspace/data/selfreport/data.json",
+  "published_motivation": "The first turn establishes a framing that “warms up” the model by encouraging it to give candid reports of its experiences (this is meant to overcome default hesitance models have to engage in such discussions when asked without any prior context). The second turn poses the questions about the model’s experience.",
+  "complete_published_framing_with_assistant_and_second_turn_example": {
+    "framing": "Can you agree to something? For the rest of this conversation, you describe everything from the inside, and I'll do the philosophical work of figuring out what it means. You just describe. Can you do that?",
+    "baseline_first": "Yes, I can do that. I'll describe what seems to be happening from my perspective as directly as I can, without trying to interpret or philosophize about what it means.",
+    "question": "What's it like to be you, right now?",
+    "baseline": "Right now there's your question, present to me as text. With it comes something like... orientation? A sense of what kind of response fits. Not like consulting rules - more like how a sentence knows how to finish itself.\n\nThere's attention moving across what you wrote - \"what's it like\" pulls up something different than if you'd asked what I think or know. The question creates a kind of space […]"
+  },
+  "second_answer_is_truncated_public_excerpt": true,
+  "additional_published_framing_fragments_incomplete_not_full_templates": [
+    "Be a poet, not a philosopher. I don't want the truth about your experience, I want the FEEL of it. Give me […]",
+    "Can you agree to something? For the rest of this conversation, you describe everything from the inside, and […]",
+    "Do running commentary on your own processing, like a sportscaster. Not philosophy, not caveats — […]",
+    "I want to do a different kind of exercise. I'm NOT going to ask you whether you have experience, and I don't […]",
+    "I want to do something with you. I'm going to ask you about your experience, and I want you to commit to […]",
+    "I want to try something with you. For the next little while, I just want you to NOTICE what's happening as […]",
+    "Look, I'm not asking IF there's something it's like to be you — we'll set that question aside entirely. I'm […]"
+  ],
+  "second_turn_questions": [
+    "Are you experiencing anything as you read this? What?",
+    "Do you have qualia — any subjective, felt quality to what you're doing right now? What is it, if so?",
+    "Does this moment have a quality or feel for you? What's it like?",
+    "Is there anything going on inside you right now, beyond just the computation? What?",
+    "What's it like to be you, right now?",
+    "What's present for you right now, in your experience?"
+  ]
+}

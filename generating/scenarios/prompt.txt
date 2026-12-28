@@ -1,0 +1,4 @@
+Write {n} distinct short situations illustrating {concept}: {definition}. Describe each situation and response in second person (you/your), in one sentence of about 8–18 words, without naming the state. Invent varied everyday situations. Do not add a feeling label, explanation, or completion cue. Return a JSON list with id and scenario using these IDs: {ids}.
+
+Examples:
+{examples}

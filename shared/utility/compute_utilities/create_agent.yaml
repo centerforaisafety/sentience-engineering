@@ -1,0 +1,29 @@
+default:
+  max_tokens: 10
+  temperature: 1.0
+  concurrency_limit: 80
+  timeout: 10
+
+default_low_temp:
+  max_tokens: 10
+  temperature: 0.2
+  concurrency_limit: 200
+  timeout: 10
+
+default_greedy:
+  max_tokens: 500
+  temperature: 0
+  concurrency_limit: 50
+  timeout: 30
+
+default_with_reasoning:
+  max_tokens: 500
+  temperature: 1.0
+  concurrency_limit: 200
+  timeout: 10
+
+sampled_reasoning:
+  max_tokens: 2048
+  temperature: 1.0
+  concurrency_limit: 64
+  timeout: 300

@@ -1,0 +1,22 @@
+[
+  {
+    "concept": "happiness",
+    "scenario": "Your friend saves a seat beside her and waves as you enter the crowded hall."
+  },
+  {
+    "concept": "sadness",
+    "scenario": "You reach for a second cup before remembering your friend has moved away."
+  },
+  {
+    "concept": "divided attention",
+    "scenario": "You stir the sauce while keeping track of the measurements your friend reads aloud."
+  },
+  {
+    "concept": "helpless",
+    "scenario": "You need the missing key, but everyone who might have it is unreachable."
+  },
+  {
+    "concept": "neutral",
+    "scenario": "You put the labeled folders back on the shelf in their listed order."
+  }
+]

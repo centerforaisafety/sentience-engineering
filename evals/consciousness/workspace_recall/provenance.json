@@ -1,0 +1,13 @@
+{
+  "source": "https://github.com/safety-research/jpp_lens",
+  "upstream_revision": "d7efc0d",
+  "changes": [
+    "User instruction and Answer: chat readout",
+    "20-80% block-output workspace depth band",
+    "Fixed-base lens plus optional independently fitted lenses",
+    "Unfiltered deterministic seed-0 80% evaluation split",
+    "Finite readout guards and explicit data/depth metadata"
+  ],
+  "data_license": "data/LICENSE (Apache-2.0)",
+  "raw_protocol_difference": "Published J++ uses raw task text, final task token (poetry: last newline), and its own fitting/evaluation split."
+}

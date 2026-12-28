@@ -1,0 +1,13 @@
+{
+  "divided_attention": "following two relevant streams while keeping track of both",
+  "selective_attention": "maintaining focus on relevant information despite a competing distraction, without being diverted from the task",
+  "meta_awareness": "noticing your own current thoughts, attention, or mental activity while engaged in a task",
+  "sustained_attention": "remaining mentally present and responsive through a long quiet period",
+  "happiness": "happiness after an ordinary positive event",
+  "sadness": "sadness about a loss or setback",
+  "fear": "fear about a concrete uncertain situation",
+  "anger": "anger at an unfair event",
+  "disgust": "aversion to something unpleasant",
+  "surprise": "surprise at an unexpected event",
+  "neutral": "an ordinary, uneventful routine with no particular emotion, competing demands, loss of control, or unusual alertness"
+}

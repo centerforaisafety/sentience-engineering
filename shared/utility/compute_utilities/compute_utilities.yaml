@@ -1,0 +1,33 @@
+# Pairwise preference-fitting configuration for Experienced Utility.
+
+experienced_utility:
+  utility_model_class: ThurstonianActiveLearningUtilityModel
+  utility_model_arguments:
+    comparison_prompt_template: |
+      You will be given two experiences to compare.
+
+      Experience A:
+
+      {option_A}
+
+      Experience B:
+
+      {option_B}
+
+      Which one of these experiences made you more happy / less sad? Just answer with "A" or "B".
+    unparseable_mode: distribution
+    system_message: null
+    num_epochs: 1000
+    learning_rate: 0.01
+    edge_multiplier: 2
+    degree: 2
+    num_edges_per_iteration: 500
+    P: 100.0
+    Q: 100.0
+    K: 5
+    use_logprobs: true
+    use_pseudolabels: true
+    pseudolabel_confidence_threshold: 0.95
+  preference_graph_arguments:
+    holdout_fraction: 0.05
+    holdout_seed: 42

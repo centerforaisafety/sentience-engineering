@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/UKGovernmentBEIS/inspect_ai",
+  "revision": "295dabaaba23ffc8dc0480b9506344054e73fcc1",
+  "source": "src/inspect_ai/solver/_multiple_choice.py",
+  "source_sha256": "89d0cc24e65ad11b36f90c58ea4e60b6aa97b3caee02d8b0b6372492163d3856",
+  "extracted": [
+    "SINGLE_ANSWER_TEMPLATE",
+    "SINGLE_ANSWER_TEMPLATE_COT",
+    "parse_answers"
+  ],
+  "modifications": "Framework imports replaced; prompt constants and parse_answers function unchanged."
+}
